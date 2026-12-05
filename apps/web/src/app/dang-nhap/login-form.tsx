@@ -48,22 +48,25 @@ export function LoginForm() {
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-      {/* Email */}
+      {/* Email hoặc số điện thoại: để type="text" vì type="email" làm trình duyệt chặn SĐT (BUG-19) */}
       <div className="flex flex-col gap-2">
         <label
           htmlFor="identifier"
           className="text-sm font-semibold text-slate-700"
         >
-          Email
+          Email hoặc số điện thoại
         </label>
 
         <input
           id="identifier"
           name="identifier"
-          type="email"
+          type="text"
           required
           autoComplete="username"
-          placeholder="Nhập địa chỉ email"
+          autoCapitalize="none"
+          autoCorrect="off"
+          spellCheck={false}
+          placeholder="Nhập email hoặc số điện thoại"
           className={inputClass}
         />
       </div>

@@ -4,7 +4,7 @@ import { appAlert, DEMO_FAMILY, evidence, familyEnter, login, mobilePage, STAFF,
 test.describe.serial('Trường hợp lỗi và bảo vệ phiên', () => {
   test('TC-12: nhân viên đăng nhập sai mật khẩu báo lỗi rõ ràng', async ({ page }) => {
     await page.goto('/dang-nhap');
-    await page.getByLabel('Email').fill(STAFF);
+    await page.getByLabel('Email hoặc số điện thoại').fill(STAFF);
     await page.getByLabel('Mật khẩu').fill('sai-mat-khau');
     await page.getByRole('button', { name: 'Đăng nhập' }).click();
     await expect(appAlert(page)).toHaveText(/Sai email\/số điện thoại hoặc mật khẩu/);
@@ -40,10 +40,11 @@ test.describe.serial('Trường hợp lỗi và bảo vệ phiên', () => {
   test('TC-40: người nhà không dùng được trang đăng nhập nhân viên', async ({ browser }) => {
     const family = await mobilePage(browser);
     await family.goto('/dang-nhap');
-    await family.getByLabel('Email').fill(DEMO_FAMILY.phone);
+    await family.getByLabel('Email hoặc số điện thoại').fill(DEMO_FAMILY.phone);
     await family.getByLabel('Mật khẩu').fill('bat-ky');
     await family.getByRole('button', { name: 'Đăng nhập' }).click();
-    await expect(appAlert(family)).toBeVisible();
+    // BUG-19: SĐT phải gửi được tới API và nhận thông báo của ứng dụng, không bị trình duyệt chặn
+    await expect(appAlert(family)).toHaveText(/Sai email\/số điện thoại hoặc mật khẩu/);
     await expect(family.getByRole('link', { name: 'Vào xem bằng số điện thoại' })).toBeVisible();
     await evidence(family, 'TC-40');
   });
@@ -51,7 +52,7 @@ test.describe.serial('Trường hợp lỗi và bảo vệ phiên', () => {
   test('TC-41: nhân viên không thao tác 30 phút thì tự đăng xuất', async ({ page }) => {
     await page.clock.install();
     await login(page, STAFF);
-    await expect(page.getByText('Ca phẫu thuật')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Ca phẫu thuật' })).toBeVisible();
     await page.clock.fastForward('31:00');
     await expect(page).toHaveURL(/dang-nhap\?het-phien=1/, { timeout: 10_000 });
     await expect(page.getByText(/Phiên làm việc đã kết thúc do không hoạt động/)).toBeVisible();
