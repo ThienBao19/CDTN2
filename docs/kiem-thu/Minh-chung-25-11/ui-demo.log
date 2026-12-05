@@ -1,0 +1,11 @@
+
+Running 2 tests using 1 worker
+
+(node:16386) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16386) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › tests/04-man-hinh-demo.spec.ts:6:7 › Màn hình demo cho báo cáo › trang chủ và danh sách ca của nhân viên (5.1s)
+  ✓  2 [chromium] › tests/04-man-hinh-demo.spec.ts:17:7 › Màn hình demo cho báo cáo › ứng dụng người nhà trên điện thoại (4.7s)
+
+  2 passed (11.5s)

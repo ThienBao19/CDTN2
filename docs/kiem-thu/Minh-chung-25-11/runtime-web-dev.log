@@ -1,0 +1,363 @@
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:18081
+   - Network:      http://127.0.0.1:18081
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 12.2s (743 modules)
+ GET / 200 in 12885ms
+ GET / 200 in 151ms
+ ○ Compiling /dang-nhap ...
+ ✓ Compiled /dang-nhap in 1269ms (752 modules)
+ GET /dang-nhap 200 in 1619ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /middleware in 2.2s (919 modules)
+ GET /icon.svg?1f417c2125aa0573 200 in 2577ms
+ GET /_next/webpack-hmr 404 in 2538ms
+ ○ Compiling /staff ...
+ ✓ Compiled /staff in 644ms (798 modules)
+ GET /staff 200 in 1040ms
+ GET /icon.svg?1f417c2125aa0573 200 in 35ms
+ ✓ Compiled /staff/ca-moi in 424ms (809 modules)
+ GET /staff/ca-moi 200 in 668ms
+ GET /_next/webpack-hmr 404 in 94ms
+ GET /icon.svg?1f417c2125aa0573 200 in 115ms
+ GET /dang-nhap 200 in 294ms
+ GET /_next/webpack-hmr 404 in 56ms
+ GET /icon.svg?1f417c2125aa0573 200 in 88ms
+ ○ Compiling /nguoi-nha ...
+ ✓ Compiled /nguoi-nha in 1289ms (784 modules)
+ GET /nguoi-nha 200 in 1549ms
+ GET /icon.svg?1f417c2125aa0573 200 in 58ms
+ GET /_next/webpack-hmr 404 in 55ms
+ ○ Compiling /theo-doi ...
+ ✓ Compiled /theo-doi in 761ms (837 modules)
+ GET /theo-doi 200 in 941ms
+ GET /icon.svg?1f417c2125aa0573 200 in 37ms
+ GET /nguoi-nha 200 in 359ms
+ GET /icon.svg?1f417c2125aa0573 200 in 42ms
+ GET /_next/webpack-hmr 404 in 39ms
+ GET /nguoi-nha 200 in 133ms
+ GET /icon.svg?1f417c2125aa0573 200 in 43ms
+ GET /_next/webpack-hmr 404 in 45ms
+ GET /nguoi-nha 200 in 46ms
+ GET /_next/webpack-hmr 404 in 36ms
+ GET /icon.svg?1f417c2125aa0573 200 in 43ms
+ GET /nguoi-nha 200 in 52ms
+ GET /icon.svg?1f417c2125aa0573 200 in 53ms
+ GET /_next/webpack-hmr 404 in 54ms
+ GET /nguoi-nha 200 in 37ms
+ GET /icon.svg?1f417c2125aa0573 200 in 72ms
+ GET /_next/webpack-hmr 404 in 64ms
+ GET /nguoi-nha 200 in 69ms
+ GET /icon.svg?1f417c2125aa0573 200 in 37ms
+ GET /_next/webpack-hmr 404 in 41ms
+ GET /nguoi-nha 200 in 43ms
+ GET /icon.svg?1f417c2125aa0573 200 in 9ms
+ GET /_next/webpack-hmr 404 in 54ms
+ GET /dang-nhap 200 in 90ms
+ GET /_next/webpack-hmr 404 in 34ms
+ GET /icon.svg?1f417c2125aa0573 200 in 38ms
+ GET /dang-nhap 200 in 114ms
+ GET /_next/webpack-hmr 404 in 31ms
+ GET /icon.svg?1f417c2125aa0573 200 in 40ms
+ ✓ Compiled /admin in 374ms (853 modules)
+ GET /admin 200 in 462ms
+ GET /icon.svg?1f417c2125aa0573 200 in 45ms
+ ✓ Compiled /admin/tai-khoan in 339ms (862 modules)
+ GET /admin/tai-khoan 200 in 461ms
+ GET /icon.svg?1f417c2125aa0573 200 in 154ms
+ GET /_next/webpack-hmr 404 in 116ms
+ GET /dang-nhap 200 in 216ms
+ GET /icon.svg?1f417c2125aa0573 200 in 60ms
+ GET /_next/webpack-hmr 404 in 61ms
+ GET /admin 200 in 33ms
+ GET /icon.svg?1f417c2125aa0573 200 in 17ms
+ ✓ Compiled /admin/danh-muc in 453ms (873 modules)
+ GET /admin/danh-muc 200 in 544ms
+ GET /_next/webpack-hmr 404 in 97ms
+ GET /icon.svg?1f417c2125aa0573 200 in 100ms
+ GET /dang-nhap 200 in 183ms
+ GET /_next/webpack-hmr 404 in 36ms
+ GET /icon.svg?1f417c2125aa0573 200 in 41ms
+ GET /admin 200 in 24ms
+ GET /icon.svg?1f417c2125aa0573 200 in 20ms
+ ✓ Compiled /admin/nhat-ky in 458ms (880 modules)
+ GET /admin/nhat-ky 200 in 545ms
+ GET /icon.svg?1f417c2125aa0573 200 in 85ms
+ GET /_next/webpack-hmr 404 in 82ms
+ ○ Compiling / ...
+ ✓ Compiled / in 613ms (581 modules)
+ GET / 200 in 703ms
+ GET /_next/webpack-hmr 404 in 49ms
+ GET /icon.svg?1f417c2125aa0573 200 in 56ms
+ GET /dang-nhap 200 in 45ms
+ GET /icon.svg?1f417c2125aa0573 200 in 41ms
+ GET /_next/webpack-hmr 404 in 39ms
+ ○ Compiling /staff ...
+ ✓ Compiled /staff in 593ms (593 modules)
+ GET /staff 200 in 646ms
+ GET /icon.svg?1f417c2125aa0573 200 in 35ms
+ GET /dang-nhap 200 in 482ms
+ GET /_next/webpack-hmr 404 in 62ms
+ GET /icon.svg?1f417c2125aa0573 200 in 71ms
+ GET /staff 200 in 35ms
+ GET /icon.svg?1f417c2125aa0573 200 in 25ms
+ ✓ Compiled /staff/ca-moi in 374ms (600 modules)
+ GET /staff/ca-moi 200 in 469ms
+ GET /icon.svg?1f417c2125aa0573 200 in 59ms
+ GET /_next/webpack-hmr 404 in 50ms
+ GET /dang-nhap 200 in 271ms
+ GET /_next/webpack-hmr 404 in 91ms
+ GET /icon.svg?1f417c2125aa0573 200 in 103ms
+ GET /staff 200 in 133ms
+ GET /icon.svg?1f417c2125aa0573 200 in 39ms
+ GET /staff/ca-moi 200 in 82ms
+ GET /icon.svg?1f417c2125aa0573 200 in 120ms
+ GET /_next/webpack-hmr 404 in 117ms
+ ○ Compiling /staff/ca/[id] ...
+ ✓ Compiled /staff/ca/[id] in 2.2s (846 modules)
+ GET /dang-nhap 200 in 1511ms
+ GET /staff/ca/2efb0d3f-1229-4c10-bd67-fec0d36dd33f 200 in 3807ms
+ GET /icon.svg?1f417c2125aa0573 200 in 88ms
+ GET /icon.svg?1f417c2125aa0573 200 in 60ms
+ GET /_next/webpack-hmr 404 in 54ms
+ GET /dang-nhap 200 in 139ms
+ GET /icon.svg?1f417c2125aa0573 200 in 87ms
+ GET /_next/webpack-hmr 404 in 85ms
+ ✓ Compiled /admin in 368ms (545 modules)
+ GET /admin 200 in 474ms
+ GET /icon.svg?1f417c2125aa0573 200 in 113ms
+ ○ Compiling /admin/nhat-ky ...
+ ✓ Compiled /admin/nhat-ky in 541ms (550 modules)
+ GET /dang-nhap 200 in 644ms
+ GET /admin/nhat-ky 200 in 1054ms
+ GET /_next/webpack-hmr 404 in 143ms
+ GET /icon.svg?1f417c2125aa0573 200 in 157ms
+ GET /icon.svg?1f417c2125aa0573 200 in 88ms
+ GET /_next/webpack-hmr 404 in 84ms
+ ○ Compiling /nguoi-nha ...
+ ✓ Compiled /nguoi-nha in 616ms (570 modules)
+ GET /nguoi-nha 200 in 891ms
+ GET /icon.svg?1f417c2125aa0573 200 in 55ms
+ GET /_next/webpack-hmr 404 in 53ms
+ ○ Compiling /theo-doi ...
+ ✓ Compiled /theo-doi in 874ms (595 modules)
+ GET /theo-doi 200 in 955ms
+ GET /icon.svg?1f417c2125aa0573 200 in 53ms
+ GET /nguoi-nha 200 in 393ms
+ GET /icon.svg?1f417c2125aa0573 200 in 54ms
+ GET /_next/webpack-hmr 404 in 52ms
+ GET /nguoi-nha 200 in 71ms
+ GET /icon.svg?1f417c2125aa0573 200 in 68ms
+ GET /_next/webpack-hmr 404 in 67ms
+ GET /nguoi-nha 200 in 46ms
+ GET /_next/webpack-hmr 404 in 248ms
+ GET /icon.svg?1f417c2125aa0573 200 in 257ms
+ GET /nguoi-nha 200 in 132ms
+ GET /icon.svg?1f417c2125aa0573 200 in 50ms
+ GET /_next/webpack-hmr 404 in 48ms
+ GET /nguoi-nha 200 in 81ms
+ GET /icon.svg?1f417c2125aa0573 200 in 99ms
+ GET /_next/webpack-hmr 404 in 93ms
+ GET /nguoi-nha 200 in 47ms
+ GET /icon.svg?1f417c2125aa0573 200 in 55ms
+ GET /_next/webpack-hmr 404 in 50ms
+ GET /nguoi-nha 200 in 82ms
+ GET /icon.svg?1f417c2125aa0573 200 in 71ms
+ GET /_next/webpack-hmr 404 in 83ms
+ GET /dang-nhap 200 in 114ms
+ GET /icon.svg?1f417c2125aa0573 200 in 37ms
+ GET /_next/webpack-hmr 404 in 36ms
+ GET /dang-nhap 200 in 386ms
+ GET /dang-nhap 200 in 488ms
+ GET /icon.svg?1f417c2125aa0573 200 in 128ms
+ GET /_next/webpack-hmr 404 in 123ms
+ GET /staff 200 in 166ms
+ GET /icon.svg?1f417c2125aa0573 200 in 170ms
+ GET /_next/webpack-hmr 404 in 171ms
+ GET /icon.svg?1f417c2125aa0573 200 in 39ms
+ GET /staff 200 in 194ms
+ GET /staff/ca-moi 200 in 262ms
+ GET /icon.svg?1f417c2125aa0573 200 in 39ms
+ GET /_next/webpack-hmr 404 in 99ms
+ GET /icon.svg?1f417c2125aa0573 200 in 115ms
+ GET /staff/ca/fc196a4e-79fb-4273-872e-6f52ebc99658 200 in 108ms
+ GET /icon.svg?1f417c2125aa0573 200 in 45ms
+ GET /dang-nhap?next=%2Fstaff%3Fx%3D7264651 200 in 531ms
+ GET /nguoi-nha 200 in 393ms
+ GET /icon.svg?1f417c2125aa0573 200 in 35ms
+ GET /icon.svg?1f417c2125aa0573 200 in 206ms
+ GET /_next/webpack-hmr 404 in 203ms
+ GET /nguoi-nha 200 in 399ms
+ GET /theo-doi 200 in 35ms
+ GET /icon.svg?1f417c2125aa0573 200 in 23ms
+ ○ Compiling /theo-doi/[id] ...
+ ✓ Compiled /theo-doi/[id] in 2.3s (914 modules)
+ GET /dang-nhap 200 in 1180ms
+ GET /theo-doi/fc196a4e-79fb-4273-872e-6f52ebc99658 200 in 3249ms
+ GET /icon.svg?1f417c2125aa0573 200 in 16ms
+ GET /icon.svg?1f417c2125aa0573 200 in 72ms
+ GET /_next/webpack-hmr 404 in 73ms
+ GET /admin 200 in 75ms
+ GET /staff/ca/fc196a4e-79fb-4273-872e-6f52ebc99658 200 in 186ms
+ GET /icon.svg?1f417c2125aa0573 200 in 71ms
+ ✓ Compiled /admin/tai-khoan in 404ms (606 modules)
+ GET /admin/tai-khoan 200 in 521ms
+ GET /_next/webpack-hmr 404 in 106ms
+ GET /icon.svg?1f417c2125aa0573 200 in 153ms
+ GET /icon.svg?1f417c2125aa0573 200 in 92ms
+ GET /_next/webpack-hmr 404 in 82ms
+ ○ Compiling /apple-icon.png ...
+ ✓ Compiled /apple-icon.png in 862ms (608 modules)
+ GET /apple-icon.png?91d67d4273274a81 200 in 934ms
+ ○ Compiling /thong-bao ...
+ ✓ Compiled /thong-bao in 850ms (929 modules)
+ GET /thong-bao 200 in 983ms
+ GET /icon.svg?1f417c2125aa0573 200 in 266ms
+ GET /_next/webpack-hmr 404 in 243ms
+ ○ Compiling /cai-dat ...
+ ✓ Compiled /cai-dat in 1493ms (940 modules)
+ GET /dang-nhap 200 in 1611ms
+ GET /cai-dat 200 in 1729ms
+ GET /_next/webpack-hmr 404 in 178ms
+ GET /icon.svg?1f417c2125aa0573 200 in 191ms
+ GET /_next/webpack-hmr 404 in 45ms
+ GET /icon.svg?1f417c2125aa0573 200 in 74ms
+ GET /theo-doi 200 in 149ms
+ GET /admin 200 in 132ms
+ GET /icon.svg?1f417c2125aa0573 200 in 83ms
+ GET /_next/webpack-hmr 404 in 155ms
+ GET /icon.svg?1f417c2125aa0573 200 in 192ms
+ GET /nguoi-nha 200 in 570ms
+ GET /nguoi-nha 200 in 789ms
+ ○ Compiling /admin/danh-muc ...
+ ✓ Compiled /admin/danh-muc in 1158ms (627 modules)
+ GET /admin/danh-muc 200 in 2731ms
+ GET /nguoi-nha 200 in 2193ms
+ GET /icon.svg?1f417c2125aa0573 200 in 104ms
+ GET /_next/webpack-hmr 404 in 99ms
+ GET /_next/webpack-hmr 404 in 219ms
+ GET /icon.svg?1f417c2125aa0573 200 in 230ms
+ GET /dang-nhap 200 in 915ms
+ GET /dang-nhap 200 in 887ms
+ GET /icon.svg?1f417c2125aa0573 200 in 148ms
+ GET /_next/webpack-hmr 404 in 352ms
+ GET /_next/webpack-hmr 404 in 334ms
+ GET /icon.svg?1f417c2125aa0573 200 in 408ms
+ GET /dang-nhap 200 in 446ms
+ GET /staff 200 in 186ms
+ GET /admin 200 in 121ms
+ GET /icon.svg?1f417c2125aa0573 200 in 71ms
+ GET /icon.svg?1f417c2125aa0573 200 in 139ms
+ GET /admin/nhat-ky 200 in 74ms
+ GET /staff/ca-moi 200 in 175ms
+ GET /icon.svg?1f417c2125aa0573 200 in 132ms
+ GET /_next/webpack-hmr 404 in 131ms
+ GET /icon.svg?1f417c2125aa0573 200 in 79ms
+ GET /staff 200 in 424ms
+ GET /_next/webpack-hmr 404 in 217ms
+ GET /_next/webpack-hmr 404 in 222ms
+ GET /icon.svg?1f417c2125aa0573 200 in 277ms
+ GET /icon.svg?1f417c2125aa0573 200 in 35ms
+ GET /staff/ca/27f80206-fb41-4010-8b47-293daa5e40fe 200 in 114ms
+ GET /icon.svg?1f417c2125aa0573 200 in 107ms
+ GET /icon.svg?1f417c2125aa0573 200 in 102ms
+ GET /dang-nhap?het-phien=1 200 in 162ms
+ GET /icon.svg?1f417c2125aa0573 200 in 95ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1251ms (631 modules)
+ GET / 200 in 2298ms
+ GET /nguoi-nha 200 in 1062ms
+ GET /icon.svg?1f417c2125aa0573 200 in 134ms
+ GET /_next/webpack-hmr 404 in 102ms
+ GET /icon.svg?1f417c2125aa0573 200 in 102ms
+ GET /_next/webpack-hmr 404 in 55ms
+ GET /dang-nhap 200 in 90ms
+ GET /theo-doi 200 in 96ms
+ GET /icon.svg?1f417c2125aa0573 200 in 68ms
+ GET / 307 in 92ms
+ GET /theo-doi 200 in 129ms
+ GET /icon.svg?1f417c2125aa0573 200 in 105ms
+ GET /_next/webpack-hmr 404 in 104ms
+ GET /staff 200 in 31ms
+ GET /icon.svg?1f417c2125aa0573 200 in 48ms
+ GET /icon.svg?1f417c2125aa0573 200 in 93ms
+ GET /_next/webpack-hmr 404 in 79ms
+ GET /nguoi-nha 307 in 72ms
+ GET /theo-doi 200 in 38ms
+ GET /icon.svg?1f417c2125aa0573 200 in 78ms
+ GET /_next/webpack-hmr 404 in 72ms
+ GET /apple-icon.png?91d67d4273274a81 200 in 108ms
+ GET / 200 in 200ms
+ GET /icon.svg?1f417c2125aa0573 200 in 44ms
+ GET /_next/webpack-hmr 404 in 45ms
+ GET /dang-nhap 200 in 58ms
+ GET /icon.svg?1f417c2125aa0573 200 in 39ms
+ GET /_next/webpack-hmr 404 in 37ms
+ GET /staff 200 in 43ms
+ GET /icon.svg?1f417c2125aa0573 200 in 15ms
+ GET /staff/ca/5478a73b-2328-4914-aebe-f6ac191fe3bc 200 in 53ms
+ GET /icon.svg?1f417c2125aa0573 200 in 33ms
+ GET /nguoi-nha 200 in 125ms
+ GET /_next/webpack-hmr 404 in 51ms
+ GET /icon.svg?1f417c2125aa0573 200 in 55ms
+ GET /theo-doi 200 in 37ms
+ GET /icon.svg?1f417c2125aa0573 200 in 40ms
+ GET /theo-doi/c56a8c5a-7834-443b-b314-51bbd211ffd4 200 in 52ms
+ GET /icon.svg?1f417c2125aa0573 200 in 81ms
+ GET /thong-bao 200 in 77ms
+ GET /icon.svg?1f417c2125aa0573 200 in 72ms
+ GET /_next/webpack-hmr 404 in 75ms
+ GET /nguoi-nha 200 in 140ms
+ GET /_next/webpack-hmr 404 in 32ms
+ GET /icon.svg?1f417c2125aa0573 200 in 41ms
+ GET /nguoi-nha 200 in 1091ms
+ GET /icon.svg?1f417c2125aa0573 200 in 53ms
+ GET /_next/webpack-hmr 404 in 47ms
+ GET /theo-doi 200 in 33ms
+ GET /icon.svg?1f417c2125aa0573 200 in 19ms
+ GET /theo-doi/c56a8c5a-7834-443b-b314-51bbd211ffd4 200 in 40ms
+ GET /icon.svg?1f417c2125aa0573 200 in 21ms
+ GET /thong-bao 200 in 59ms
+ GET /icon.svg?1f417c2125aa0573 200 in 74ms
+ GET /_next/webpack-hmr 404 in 70ms
+ GET /nguoi-nha 200 in 46ms
+ GET /icon.svg?1f417c2125aa0573 200 in 70ms
+ GET /_next/webpack-hmr 404 in 70ms
+ GET /dang-nhap 200 in 141ms
+ GET /icon.svg?1f417c2125aa0573 200 in 38ms
+ GET /_next/webpack-hmr 404 in 42ms
+ GET /staff 200 in 21ms
+ GET /icon.svg?1f417c2125aa0573 200 in 44ms
+ GET /staff/ca-moi 200 in 53ms
+ GET /_next/webpack-hmr 404 in 143ms
+ GET /icon.svg?1f417c2125aa0573 200 in 117ms
+ GET /staff/ca/3763914a-d0af-456a-9b9e-79b0f6a92525 200 in 43ms
+ GET /icon.svg?1f417c2125aa0573 200 in 83ms
+ GET /nguoi-nha 200 in 105ms
+ GET /icon.svg?1f417c2125aa0573 200 in 75ms
+ GET /_next/webpack-hmr 404 in 75ms
+ GET /theo-doi 200 in 52ms
+ GET /icon.svg?1f417c2125aa0573 200 in 29ms
+ GET / 307 in 109ms
+ GET /theo-doi 200 in 39ms
+ GET /_next/webpack-hmr 404 in 39ms
+ GET /icon.svg?1f417c2125aa0573 200 in 51ms
+ GET /nguoi-nha 307 in 55ms
+ GET /theo-doi 200 in 34ms
+ GET /icon.svg?1f417c2125aa0573 200 in 44ms
+ GET /_next/webpack-hmr 404 in 55ms
+ GET /apple-icon.png?91d67d4273274a81 200 in 52ms
+ GET /dang-nhap 200 in 147ms
+ GET /icon.svg?1f417c2125aa0573 200 in 36ms
+ GET /_next/webpack-hmr 404 in 31ms
+ GET /dang-nhap 200 in 48ms
+ GET /icon.svg?1f417c2125aa0573 200 in 42ms
+ GET /_next/webpack-hmr 404 in 39ms
+ GET /admin 200 in 27ms
+ GET /icon.svg?1f417c2125aa0573 200 in 37ms
+ GET /admin/nhat-ky 200 in 41ms
+ GET /_next/webpack-hmr 404 in 58ms
+ GET /icon.svg?1f417c2125aa0573 200 in 62ms

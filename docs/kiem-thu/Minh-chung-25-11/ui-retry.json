@@ -1,0 +1,1112 @@
+{
+  "config": {
+    "configFile": "/workspace/work/project/CDTN2-main/e2e/retest.config.ts",
+    "rootDir": "/workspace/work/project/CDTN2-main/e2e/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/workspace/work/ui-retry-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/workspace/work/project/CDTN2-main/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "01-luong-chinh.spec.ts",
+      "file": "01-luong-chinh.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Luồng chính nhân viên và người nhà",
+          "file": "01-luong-chinh.spec.ts",
+          "line": 5,
+          "column": 15,
+          "specs": [
+            {
+              "title": "TC-16: nhân viên tạo bệnh nhân mới và ca phẫu thuật",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6706,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/staff\\/ca\\//\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:18080/staff/ca-moi\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    8 × unexpected value \"http://127.0.0.1:18080/staff/ca-moi\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/staff\\/ca\\//\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:18080/staff/ca-moi\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    8 × unexpected value \"http://127.0.0.1:18080/staff/ca-moi\"\u001b[22m\n\n    at /workspace/work/project/CDTN2-main/e2e/tests/01-luong-chinh.spec.ts:28:25",
+                        "location": {
+                          "file": "/workspace/work/project/CDTN2-main/e2e/tests/01-luong-chinh.spec.ts",
+                          "column": 25,
+                          "line": 28
+                        },
+                        "snippet": "  26 |     await staff.getByLabel('Phòng mổ').selectOption({ label: 'Phòng mổ 2' });\n  27 |     await staff.getByRole('button', { name: 'Tạo ca' }).click();\n> 28 |     await expect(staff).toHaveURL(/\\/staff\\/ca\\//);\n     |                         ^\n  29 |     await expect(staff.getByRole('button', { name: /Chuyển sang: Đang chuẩn bị/ })).toBeVisible();\n  30 |     surgeryUrl = staff.url();\n  31 |     await evidence(staff, 'TC-16');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/work/project/CDTN2-main/e2e/tests/01-luong-chinh.spec.ts",
+                            "column": 25,
+                            "line": 28
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/staff\\/ca\\//\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:18080/staff/ca-moi\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    8 × unexpected value \"http://127.0.0.1:18080/staff/ca-moi\"\u001b[22m\n\n\n  26 |     await staff.getByLabel('Phòng mổ').selectOption({ label: 'Phòng mổ 2' });\n  27 |     await staff.getByRole('button', { name: 'Tạo ca' }).click();\n> 28 |     await expect(staff).toHaveURL(/\\/staff\\/ca\\//);\n     |                         ^\n  29 |     await expect(staff.getByRole('button', { name: /Chuyển sang: Đang chuẩn bị/ })).toBeVisible();\n  30 |     surgeryUrl = staff.url();\n  31 |     await evidence(staff, 'TC-16');\n    at /workspace/work/project/CDTN2-main/e2e/tests/01-luong-chinh.spec.ts:28:25"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:35.748Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/workspace/work/ui-retry-traces/01-luong-chinh-Luồng-chính-ed62a-h-nhân-mới-và-ca-phẫu-thuật-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/workspace/work/ui-retry-traces/01-luong-chinh-Luồng-chính-ed62a-h-nhân-mới-và-ca-phẫu-thuật-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/work/project/CDTN2-main/e2e/tests/01-luong-chinh.spec.ts",
+                        "column": 25,
+                        "line": 28
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-eeba3d3582502846332f",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "UC-01: nhân viên đăng ký người nhà (SĐT + họ tên)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:48.019Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-e28fc1f37d0007c1e6aa",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-03: người nhà vào xem bằng SĐT + họ tên + tên bệnh nhân (không mật khẩu)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:48.019Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-7fe71a6d2f40780427e6",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 42,
+              "column": 7
+            },
+            {
+              "title": "TC-01: nhân viên chuyển trạng thái có bước xác nhận",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:48.020Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-4ed370fa91aad7a22410",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "TC-26: màn hình người nhà tự cập nhật ngay (SSE)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:48.020Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-babd0218394f22bde81e",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 65,
+              "column": 7
+            },
+            {
+              "title": "TC-24: đổi giờ mổ → người nhà nhận thông báo đổi lịch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:48.020Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-bf969047c8f089c51e17",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 70,
+              "column": 7
+            },
+            {
+              "title": "TC-08: nhân viên gỡ quyền → người nhà không xem được nữa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:48.020Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8bf711fbcb0ba4ef7f50-acbf36878a9d4d519800",
+              "file": "01-luong-chinh.spec.ts",
+              "line": 81,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-loi-va-phien.spec.ts",
+      "file": "02-loi-va-phien.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Trường hợp lỗi và bảo vệ phiên",
+          "file": "02-loi-va-phien.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-12: nhân viên đăng nhập sai mật khẩu báo lỗi rõ ràng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3504,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:49.067Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-8c77b23078368e742a30",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "người nhà gõ không dấu, viết hoa thường lẫn lộn vẫn vào được",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4129,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:53.475Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-51e23c60b5ca5e57c94e",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 14,
+              "column": 7
+            },
+            {
+              "title": "TC-04: sai tên bệnh nhân thì không vào được",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1713,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:57.618Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-63d1f53e7374a421d293",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "TC-05: nhập sai 5 lần thì bị tạm khóa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8425,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:44:59.349Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-45eac7ba856a08064811",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 29,
+              "column": 7
+            },
+            {
+              "title": "TC-40: người nhà không dùng được trang đăng nhập nhân viên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6551,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('p[role=alert]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p[role=alert]')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('p[role=alert]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p[role=alert]')\u001b[22m\n\n    at /workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts:46:36",
+                        "location": {
+                          "file": "/workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts",
+                          "column": 36,
+                          "line": 46
+                        },
+                        "snippet": "  44 |     await family.getByLabel('Mật khẩu').fill('bat-ky');\n  45 |     await family.getByRole('button', { name: 'Đăng nhập' }).click();\n> 46 |     await expect(appAlert(family)).toBeVisible();\n     |                                    ^\n  47 |     await expect(family.getByRole('link', { name: 'Vào xem bằng số điện thoại' })).toBeVisible();\n  48 |     await evidence(family, 'TC-40');\n  49 |   });"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts",
+                            "column": 36,
+                            "line": 46
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('p[role=alert]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p[role=alert]')\u001b[22m\n\n\n  44 |     await family.getByLabel('Mật khẩu').fill('bat-ky');\n  45 |     await family.getByRole('button', { name: 'Đăng nhập' }).click();\n> 46 |     await expect(appAlert(family)).toBeVisible();\n     |                                    ^\n  47 |     await expect(family.getByRole('link', { name: 'Vào xem bằng số điện thoại' })).toBeVisible();\n  48 |     await evidence(family, 'TC-40');\n  49 |   });\n    at /workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts:46:36"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:45:07.788Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/workspace/work/ui-retry-traces/02-loi-va-phien-Trường-hợp-d98de-c-trang-đăng-nhập-nhân-viên-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/workspace/work/ui-retry-traces/02-loi-va-phien-Trường-hợp-d98de-c-trang-đăng-nhập-nhân-viên-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts",
+                        "column": 36,
+                        "line": 46
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-0bdf39d4adaaa974e1de",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 40,
+              "column": 7
+            },
+            {
+              "title": "TC-41: nhân viên không thao tác 30 phút thì tự đăng xuất",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4520,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Ca phẫu thuật')\nExpected: visible\nError: strict mode violation: getByText('Ca phẫu thuật') resolved to 2 elements:\n    1) <span>Ca phẫu thuật</span> aka getByRole('link', { name: 'Ca phẫu thuật' })\n    2) <h1 class=\"text-2xl font-bold\">Ca phẫu thuật</h1> aka getByRole('heading', { name: 'Ca phẫu thuật' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Ca phẫu thuật')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Ca phẫu thuật')\nExpected: visible\nError: strict mode violation: getByText('Ca phẫu thuật') resolved to 2 elements:\n    1) <span>Ca phẫu thuật</span> aka getByRole('link', { name: 'Ca phẫu thuật' })\n    2) <h1 class=\"text-2xl font-bold\">Ca phẫu thuật</h1> aka getByRole('heading', { name: 'Ca phẫu thuật' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Ca phẫu thuật')\u001b[22m\n\n    at /workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts:54:51",
+                        "location": {
+                          "file": "/workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts",
+                          "column": 51,
+                          "line": 54
+                        },
+                        "snippet": "  52 |     await page.clock.install();\n  53 |     await login(page, STAFF);\n> 54 |     await expect(page.getByText('Ca phẫu thuật')).toBeVisible();\n     |                                                   ^\n  55 |     await page.clock.fastForward('31:00');\n  56 |     await expect(page).toHaveURL(/dang-nhap\\?het-phien=1/, { timeout: 10_000 });\n  57 |     await expect(page.getByText(/Phiên làm việc đã kết thúc do không hoạt động/)).toBeVisible();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts",
+                            "column": 51,
+                            "line": 54
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Ca phẫu thuật')\nExpected: visible\nError: strict mode violation: getByText('Ca phẫu thuật') resolved to 2 elements:\n    1) <span>Ca phẫu thuật</span> aka getByRole('link', { name: 'Ca phẫu thuật' })\n    2) <h1 class=\"text-2xl font-bold\">Ca phẫu thuật</h1> aka getByRole('heading', { name: 'Ca phẫu thuật' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Ca phẫu thuật')\u001b[22m\n\n\n  52 |     await page.clock.install();\n  53 |     await login(page, STAFF);\n> 54 |     await expect(page.getByText('Ca phẫu thuật')).toBeVisible();\n     |                                                   ^\n  55 |     await page.clock.fastForward('31:00');\n  56 |     await expect(page).toHaveURL(/dang-nhap\\?het-phien=1/, { timeout: 10_000 });\n  57 |     await expect(page.getByText(/Phiên làm việc đã kết thúc do không hoạt động/)).toBeVisible();\n    at /workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts:54:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:45:16.736Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/workspace/work/ui-retry-traces/02-loi-va-phien-Trường-hợp-33f23-ác-30-phút-thì-tự-đăng-xuất-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/workspace/work/ui-retry-traces/02-loi-va-phien-Trường-hợp-33f23-ác-30-phút-thì-tự-đăng-xuất-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts",
+                        "column": 51,
+                        "line": 54
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-df69939c6e8c26fcd9aa",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 51,
+              "column": 7
+            },
+            {
+              "title": "TC-14: trang nội bộ yêu cầu đăng nhập; trang người nhà dẫn về /nguoi-nha",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5871,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:45:24.970Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "40d6dbd5b00428f7ccaa-9b555684b39f644bbdee",
+              "file": "02-loi-va-phien.spec.ts",
+              "line": 63,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-quan-tri.spec.ts",
+      "file": "03-quan-tri.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Trang quản trị (FR-11, FR-12)",
+          "file": "03-quan-tri.spec.ts",
+          "line": 4,
+          "column": 15,
+          "specs": [
+            {
+              "title": "TC-27 + TC-28: tạo tài khoản nhân viên rồi khóa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10559,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:45:32.065Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "918676efcc9674ad4607-3f8b42cb9d1a5d6e611f",
+              "file": "03-quan-tri.spec.ts",
+              "line": 9,
+              "column": 7
+            },
+            {
+              "title": "TC-29: danh mục phòng và nội dung thông báo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13003,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:45:42.650Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "918676efcc9674ad4607-5de752142cc97a290980",
+              "file": "03-quan-tri.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "TC-30: nhật ký truy cập lọc theo hành động",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12110,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:45:55.681Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "918676efcc9674ad4607-b12bc651f136cf1db3ec",
+              "file": "03-quan-tri.spec.ts",
+              "line": 30,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04-man-hinh-demo.spec.ts",
+      "file": "04-man-hinh-demo.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Màn hình demo cho báo cáo",
+          "file": "04-man-hinh-demo.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "trang chủ và danh sách ca của nhân viên",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 60172,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/workspace/work/project/CDTN2-main/e2e/tests/04-man-hinh-demo.spec.ts",
+                            "column": 56,
+                            "line": 12
+                          },
+                          "message": "Error: locator.click: Test timeout of 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: /DEMO-002/ })\u001b[22m\n\n\n  10 |     await expect(page.getByText('DEMO-001', { exact: true }).filter({ visible: true })).toBeVisible();\n  11 |     await evidence(page, 'demo-02-nhan-vien-danh-sach-ca');\n> 12 |     await page.getByRole('row', { name: /DEMO-002/ }).getByRole('link', { name: /Chi tiết/ }).click();\n     |                                                        ^\n  13 |     await expect(page.getByText('Lịch sử trạng thái')).toBeVisible();\n  14 |     await evidence(page, 'demo-03-nhan-vien-chi-tiet-ca');\n  15 |   });\n    at /workspace/work/project/CDTN2-main/e2e/tests/04-man-hinh-demo.spec.ts:12:56"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:46:07.876Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/workspace/work/ui-retry-traces/04-man-hinh-demo-Màn-hình--f03b1--danh-sách-ca-của-nhân-viên-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/workspace/work/ui-retry-traces/04-man-hinh-demo-Màn-hình--f03b1--danh-sách-ca-của-nhân-viên-chromium/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07eb8725a5f6cd203a64-61979c04e38e2ea8705b",
+              "file": "04-man-hinh-demo.spec.ts",
+              "line": 6,
+              "column": 7
+            },
+            {
+              "title": "ứng dụng người nhà trên điện thoại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7055,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:47:08.845Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07eb8725a5f6cd203a64-d98c266be2e010b7f0cf",
+              "file": "04-man-hinh-demo.spec.ts",
+              "line": 17,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "07-am-bao-va-phien.spec.ts",
+      "file": "07-am-bao-va-phien.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Âm báo, chuông khi kết thúc và giữ phiên người nhà",
+          "file": "07-am-bao-va-phien.spec.ts",
+          "line": 35,
+          "column": 15,
+          "specs": [
+            {
+              "title": "TC-52: mở lại app khi phiên còn hạn thì vào thẳng màn hình theo dõi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4148,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:47:16.446Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c77bced525c577fc20f-7ced06aa57dc6e12a235",
+              "file": "07-am-bao-va-phien.spec.ts",
+              "line": 63,
+              "column": 7
+            },
+            {
+              "title": "TC-53: xong một giai đoạn thì kêu âm báo ngắn và rung",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 465,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:47:27.818Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c77bced525c577fc20f-ba87e9f40608ec231857",
+              "file": "07-am-bao-va-phien.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "TC-54: ca kết thúc thì chuông reo, rung liên tục tới khi bấm tắt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5231,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-25T07:47:28.302Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c77bced525c577fc20f-760c908fbca4c96063b3",
+              "file": "07-am-bao-va-phien.spec.ts",
+              "line": 84,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "retest-audit.spec.ts",
+      "file": "retest-audit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC_IN_QTV_NN_03: đăng nhập nhân viên bằng số điện thoại người nhà và kiểm tra nhật ký",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5578,
+                  "error": {
+                    "message": "Error: Form phải cho gửi SĐT để API xử lý và ghi nhật ký\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Form phải cho gửi SĐT để API xử lý và ghi nhật ký\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /workspace/work/project/CDTN2-main/e2e/tests/retest-audit.spec.ts:31:70",
+                    "location": {
+                      "file": "/workspace/work/project/CDTN2-main/e2e/tests/retest-audit.spec.ts",
+                      "column": 70,
+                      "line": 31
+                    },
+                    "snippet": "  29 |   await page.goto('/admin/nhat-ky');\n  30 |   await evidence(page, 'TC_IN_QTV_NN_03-nhat-ky');\n> 31 |   expect(valid, 'Form phải cho gửi SĐT để API xử lý và ghi nhật ký').toBeTruthy();\n     |                                                                      ^\n  32 |   await expect(page).toHaveURL(/nhat-ky/);\n  33 |   expect(after).toBe(before + 1);\n  34 | });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/work/project/CDTN2-main/e2e/tests/retest-audit.spec.ts",
+                        "column": 70,
+                        "line": 31
+                      },
+                      "message": "Error: Form phải cho gửi SĐT để API xử lý và ghi nhật ký\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  29 |   await page.goto('/admin/nhat-ky');\n  30 |   await evidence(page, 'TC_IN_QTV_NN_03-nhat-ky');\n> 31 |   expect(valid, 'Form phải cho gửi SĐT để API xử lý và ghi nhật ký').toBeTruthy();\n     |                                                                      ^\n  32 |   await expect(page).toHaveURL(/nhat-ky/);\n  33 |   expect(after).toBe(before + 1);\n  34 | });\n    at /workspace/work/project/CDTN2-main/e2e/tests/retest-audit.spec.ts:31:70"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "{\"valid\":false,\"submitted\":0,\"before\":2,\"after\":2}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T07:47:33.554Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/work/ui-retry-traces/retest-audit-TC-IN-QTV-NN--99187-ười-nhà-và-kiểm-tra-nhật-ký-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/work/ui-retry-traces/retest-audit-TC-IN-QTV-NN--99187-ười-nhà-và-kiểm-tra-nhật-ký-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/work/project/CDTN2-main/e2e/tests/retest-audit.spec.ts",
+                    "column": 70,
+                    "line": 31
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0bda029bc393f75fc98a-868f8aa15e418d23fa1c",
+          "file": "retest-audit.spec.ts",
+          "line": 4,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-25T07:44:34.786Z",
+    "duration": 184807.343,
+    "expected": 12,
+    "skipped": 6,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

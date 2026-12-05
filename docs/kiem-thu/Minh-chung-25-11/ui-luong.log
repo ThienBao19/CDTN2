@@ -1,0 +1,19 @@
+
+Running 10 tests using 1 worker
+
+(node:14687) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14687) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium] › tests/01-luong-chinh.spec.ts:17:7 › Luồng chính nhân viên và người nhà › TC-16: nhân viên tạo bệnh nhân mới và ca phẫu thuật (3.4s)
+  ✓   2 [chromium] › tests/01-luong-chinh.spec.ts:34:7 › Luồng chính nhân viên và người nhà › UC-01: nhân viên đăng ký người nhà (SĐT + họ tên) (855ms)
+  ✓   3 [chromium] › tests/01-luong-chinh.spec.ts:42:7 › Luồng chính nhân viên và người nhà › TC-03: người nhà vào xem bằng SĐT + họ tên + tên bệnh nhân (không mật khẩu) (8.6s)
+  ✓   4 [chromium] › tests/01-luong-chinh.spec.ts:55:7 › Luồng chính nhân viên và người nhà › TC-01: nhân viên chuyển trạng thái có bước xác nhận (3.4s)
+  ✓   5 [chromium] › tests/01-luong-chinh.spec.ts:65:7 › Luồng chính nhân viên và người nhà › TC-26: màn hình người nhà tự cập nhật ngay (SSE) (196ms)
+  ✓   6 [chromium] › tests/01-luong-chinh.spec.ts:70:7 › Luồng chính nhân viên và người nhà › TC-24: đổi giờ mổ → người nhà nhận thông báo đổi lịch (3.6s)
+  ✓   7 [chromium] › tests/01-luong-chinh.spec.ts:81:7 › Luồng chính nhân viên và người nhà › TC-08: nhân viên gỡ quyền → người nhà không xem được nữa (12.7s)
+  ✓   8 [chromium] › tests/07-am-bao-va-phien.spec.ts:63:7 › Âm báo, chuông khi kết thúc và giữ phiên người nhà › TC-52: mở lại app khi phiên còn hạn thì vào thẳng màn hình theo dõi (6.6s)
+  ✓   9 [chromium] › tests/07-am-bao-va-phien.spec.ts:75:7 › Âm báo, chuông khi kết thúc và giữ phiên người nhà › TC-53: xong một giai đoạn thì kêu âm báo ngắn và rung (681ms)
+  ✓  10 [chromium] › tests/07-am-bao-va-phien.spec.ts:84:7 › Âm báo, chuông khi kết thúc và giữ phiên người nhà › TC-54: ca kết thúc thì chuông reo, rung liên tục tới khi bấm tắt (5.4s)
+
+  10 passed (1.1m)
