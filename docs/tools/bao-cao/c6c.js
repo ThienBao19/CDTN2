@@ -2,7 +2,7 @@ const { h2, p, bullets, tbl } = require('./lib');
 
 module.exports = () => [
   h2('6.5. Lỗi phát hiện và xử lý'),
-  p('Trong quá trình kiểm thử, nhóm ghi nhận 18 lỗi vào Bug log; tất cả đã được sửa và có test hồi quy.'),
+  p('Trong quá trình kiểm thử, nhóm ghi nhận 19 lỗi vào Bug log; tất cả đã được sửa và có test hồi quy. Các hạn chế không sửa trong phạm vi đề tài được ghi riêng (HC-01 đến HC-08) và tóm tắt ở mục 6.6.'),
   ...tbl('Lỗi đã phát hiện và sửa', ['Mã', 'Lỗi', 'Mức độ', 'Phát hiện nhờ'], [
     ['BUG-01', 'Giới hạn đăng nhập né được bằng X-Forwarded-For giả', 'Cao', 'Rà soát bảo mật'],
     ['BUG-02', 'Liên kết được với ca đã hoàn tất (nay: không đăng ký người nhà cho ca đã kết thúc)', 'Cao', 'Đối chiếu mục 7 tài liệu'],
@@ -22,6 +22,7 @@ module.exports = () => [
     ['BUG-16', 'Sao lưu báo thành công dù pg_dump lỗi', 'Trung bình', 'Chụp minh chứng sao lưu'],
     ['BUG-17', 'Người nhà thoát app rồi mở lại từ màn hình chính bị bắt nhập lại thông tin', 'Cao', 'Thử trên iPhone thật'],
     ['BUG-18', 'Người nhà thứ hai trên cùng điện thoại không nhận thông báo đẩy', 'Cao', 'Thử trên iPhone thật'],
+    ['BUG-19', 'Ô đăng nhập để type=email nên không nhập được số điện thoại (lỗi lặp lại khi làm lại giao diện); đã sửa 05/12/2026', 'Trung bình', 'Kiểm thử lại 25/11'],
   ], [1.2, 5.2, 1.6, 2.6]),
   p('Phân tích: phần lớn lỗi nghiêm trọng không nằm ở luồng chính (đã được kiểm thử kỹ từ Sprint 1) mà ở **ranh giới giữa các thành phần**: giữa web và API (proxy, cookie, địa chỉ IP), giữa ứng dụng và môi trường triển khai (Docker, sao lưu). Các lỗi này chỉ lộ ra khi chạy hệ thống như thật: thử tải, triển khai Docker và thử khôi phục dữ liệu. Đây là bài học chính của nhóm về kiểm thử.'),
   h2('6.6. Hạn chế đã biết'),
@@ -30,6 +31,8 @@ module.exports = () => [
     'Bộ đếm nhập sai mã và kênh sự kiện SSE lưu trong bộ nhớ: đúng khi chạy một instance API; chạy nhiều instance cần chuyển sang Redis.',
     'Đăng xuất chỉ xóa phiên trên thiết bị đó; muốn thu hồi mọi phiên thì đổi mật khẩu.',
     'Giới hạn đăng nhập theo tài khoản có thể bị lợi dụng để làm một tài khoản bị chặn đăng nhập trong 1 phút.',
+    'Thông báo quá giờ do nhân viên bấm gửi, hệ thống không tự gửi khi ca vượt giờ dự kiến.',
+    'Độ bao phủ mã hiện là 88,93% dòng lệnh, chưa đạt ngưỡng > 90%; bản build image Docker chưa được kiểm lại trong đợt 25/11 (TC-43).',
     'Người nhà vào xem không cần mật khẩu (theo yêu cầu): ai biết đúng số điện thoại, họ tên người nhà và họ tên bệnh nhân đã được đăng ký thì xem được. Rủi ro được giảm bằng việc chỉ người được nhân viên đăng ký mới vào được, khóa sau 5 lần sai, phiên hết khi ca kết thúc và nhật ký truy cập.',
   ]),
 ];
