@@ -28,7 +28,7 @@ export async function evidence(page: Page, name: string): Promise<void> {
 
 export async function login(page: Page, identifier: string, password = seedPassword()): Promise<void> {
   await page.goto('/dang-nhap');
-  await page.getByLabel('Email').fill(identifier);
+  await page.getByLabel('Email hoặc số điện thoại').fill(identifier);
   await page.getByLabel('Mật khẩu').fill(password);
   await page.getByRole('button', { name: 'Đăng nhập' }).click();
   await expect(page).not.toHaveURL(/dang-nhap/);
