@@ -1,0 +1,372 @@
+ nginx Pulling 
+ f18232174bc9 Pulling fs layer 
+ 61ca4f733c80 Pulling fs layer 
+ b464cfdf2a63 Pulling fs layer 
+ d7e507024086 Pulling fs layer 
+ 81bd8ed7ec67 Pulling fs layer 
+ 197eb75867ef Pulling fs layer 
+ 34a64644b756 Pulling fs layer 
+ 39c2ddfd6010 Pulling fs layer 
+ 81bd8ed7ec67 Waiting 
+ 197eb75867ef Waiting 
+ 34a64644b756 Waiting 
+ 39c2ddfd6010 Waiting 
+ d7e507024086 Waiting 
+ f18232174bc9 Downloading [>                                                  ]   48.5kB/3.642MB
+ 61ca4f733c80 Downloading [>                                                  ]  32.12kB/1.791MB
+ f18232174bc9 Downloading [================>                                  ]  1.171MB/3.642MB
+ b464cfdf2a63 Downloading [==================================================>]     629B/629B
+ b464cfdf2a63 Verifying Checksum 
+ b464cfdf2a63 Download complete 
+ 61ca4f733c80 Downloading [=================================>                 ]  1.204MB/1.791MB
+ f18232174bc9 Downloading [=====================>                             ]  1.565MB/3.642MB
+ 61ca4f733c80 Downloading [===========================================>       ]  1.565MB/1.791MB
+ f18232174bc9 Verifying Checksum 
+ f18232174bc9 Download complete 
+ f18232174bc9 Extracting [>                                                  ]  65.54kB/3.642MB
+ 61ca4f733c80 Downloading [==================================================>]  1.791MB/1.791MB
+ 61ca4f733c80 Verifying Checksum 
+ 61ca4f733c80 Download complete 
+ f18232174bc9 Extracting [==================================================>]  3.642MB/3.642MB
+ f18232174bc9 Extracting [==================================================>]  3.642MB/3.642MB
+ f18232174bc9 Pull complete 
+ 61ca4f733c80 Extracting [>                                                  ]  32.77kB/1.791MB
+ d7e507024086 Downloading [==================================================>]     955B/955B
+ d7e507024086 Verifying Checksum 
+ d7e507024086 Download complete 
+ 61ca4f733c80 Extracting [==================================================>]  1.791MB/1.791MB
+ 61ca4f733c80 Extracting [==================================================>]  1.791MB/1.791MB
+ 81bd8ed7ec67 Downloading [==================================================>]     402B/402B
+ 81bd8ed7ec67 Verifying Checksum 
+ 81bd8ed7ec67 Download complete 
+ 34a64644b756 Downloading [==================================================>]  1.397kB/1.397kB
+ 34a64644b756 Verifying Checksum 
+ 34a64644b756 Download complete 
+ 61ca4f733c80 Pull complete 
+ b464cfdf2a63 Extracting [==================================================>]     629B/629B
+ b464cfdf2a63 Extracting [==================================================>]     629B/629B
+ 197eb75867ef Downloading [==================================================>]  1.209kB/1.209kB
+ 197eb75867ef Verifying Checksum 
+ 197eb75867ef Download complete 
+ b464cfdf2a63 Pull complete 
+ d7e507024086 Extracting [==================================================>]     955B/955B
+ d7e507024086 Extracting [==================================================>]     955B/955B
+ 39c2ddfd6010 Downloading [>                                                  ]  155.6kB/15.52MB
+ d7e507024086 Pull complete 
+ 81bd8ed7ec67 Extracting [==================================================>]     402B/402B
+ 81bd8ed7ec67 Extracting [==================================================>]     402B/402B
+ 39c2ddfd6010 Downloading [=======================>                           ]  7.447MB/15.52MB
+ 81bd8ed7ec67 Pull complete 
+ 197eb75867ef Extracting [==================================================>]  1.209kB/1.209kB
+ 197eb75867ef Extracting [==================================================>]  1.209kB/1.209kB
+ 39c2ddfd6010 Downloading [===============================================>   ]  14.75MB/15.52MB
+ 39c2ddfd6010 Verifying Checksum 
+ 39c2ddfd6010 Download complete 
+ 197eb75867ef Pull complete 
+ 34a64644b756 Extracting [==================================================>]  1.397kB/1.397kB
+ 34a64644b756 Extracting [==================================================>]  1.397kB/1.397kB
+ 34a64644b756 Pull complete 
+ 39c2ddfd6010 Extracting [>                                                  ]  163.8kB/15.52MB
+ 39c2ddfd6010 Extracting [====>                                              ]  1.475MB/15.52MB
+ 39c2ddfd6010 Extracting [================================>                  ]  10.16MB/15.52MB
+ 39c2ddfd6010 Extracting [==================================================>]  15.52MB/15.52MB
+ 39c2ddfd6010 Pull complete 
+ nginx Pulled 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.59kB done
+#1 DONE 0.0s
+
+#2 [web internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.19kB done
+#2 DONE 0.0s
+
+#3 [api internal] load build definition from Dockerfile
+#3 transferring dockerfile: 931B done
+#3 DONE 0.0s
+
+#4 [api internal] load metadata for docker.io/library/node:24-bookworm-slim
+#4 DONE 1.0s
+
+#5 [web internal] load .dockerignore
+#5 transferring context: 172B done
+#5 DONE 0.0s
+
+#6 [api internal] load build context
+#6 transferring context: 590.03kB 0.1s done
+#6 DONE 0.1s
+
+#7 [web internal] load build context
+#7 transferring context: 752.60kB 0.0s done
+#7 DONE 0.1s
+
+#8 [api base 1/3] FROM docker.io/library/node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530
+#8 resolve docker.io/library/node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 0.0s done
+#8 sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 3.93kB / 3.93kB done
+#8 sha256:e0e989b967dacc279681ed81774b2ce9eeebbb0efb8e0c427573235bebf1eda1 1.93kB / 1.93kB done
+#8 sha256:bf02aa31cbbc82abe0aa534d4cb1be22ea108bd3afd9087dfac4deb691be30d0 6.71kB / 6.71kB done
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 0.1s
+#8 sha256:b65f2e54b23e6e93a5b5b30496f0d9f9ef198caf39941cc595b541429529510a 0B / 3.31kB 0.1s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 0B / 51.10MB 0.1s
+#8 sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 3.93kB / 3.93kB done
+#8 sha256:e0e989b967dacc279681ed81774b2ce9eeebbb0efb8e0c427573235bebf1eda1 1.93kB / 1.93kB done
+#8 sha256:bf02aa31cbbc82abe0aa534d4cb1be22ea108bd3afd9087dfac4deb691be30d0 6.71kB / 6.71kB done
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 4.19MB / 28.25MB 0.3s
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 0.4s
+#8 sha256:b65f2e54b23e6e93a5b5b30496f0d9f9ef198caf39941cc595b541429529510a 3.31kB / 3.31kB 0.3s done
+#8 sha256:1b1d337d4a7c3d77dd3d54dba0aabe499fa489272c2c691d86edb4026fda2a28 0B / 1.71MB 0.4s
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 0.5s
+#8 sha256:b65f2e54b23e6e93a5b5b30496f0d9f9ef198caf39941cc595b541429529510a 3.31kB / 3.31kB 0.3s done
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 19.92MB / 28.25MB 0.7s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 7.34MB / 51.10MB 0.7s
+#8 sha256:1b1d337d4a7c3d77dd3d54dba0aabe499fa489272c2c691d86edb4026fda2a28 1.05MB / 1.71MB 0.7s
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 23.07MB / 28.25MB 0.8s
+#8 sha256:bfaf5d99692a2233104faf5422d4c6680b654354b3de52e668fbb4a8e4cb7668 0B / 449B 0.8s
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 0.9s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 12.58MB / 51.10MB 0.9s
+#8 sha256:1b1d337d4a7c3d77dd3d54dba0aabe499fa489272c2c691d86edb4026fda2a28 1.71MB / 1.71MB 0.7s done
+#8 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#8 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 0.9s done
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 24.12MB / 51.10MB 1.1s
+#8 sha256:bfaf5d99692a2233104faf5422d4c6680b654354b3de52e668fbb4a8e4cb7668 449B / 449B 1.0s done
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 30.41MB / 51.10MB 1.2s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 37.75MB / 51.10MB 1.3s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 44.04MB / 51.10MB 1.4s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 51.10MB / 51.10MB 1.5s
+#8 sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 51.10MB / 51.10MB 1.5s done
+#8 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.6s done
+#8 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.6s done
+#8 extracting sha256:b65f2e54b23e6e93a5b5b30496f0d9f9ef198caf39941cc595b541429529510a done
+#8 extracting sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102
+#8 extracting sha256:fa47c2d97c6fdb85e2572639fde0d181a8589ee08e9973b3777a16d44ce98102 1.4s done
+#8 extracting sha256:1b1d337d4a7c3d77dd3d54dba0aabe499fa489272c2c691d86edb4026fda2a28
+#8 extracting sha256:1b1d337d4a7c3d77dd3d54dba0aabe499fa489272c2c691d86edb4026fda2a28 0.3s done
+#8 extracting sha256:bfaf5d99692a2233104faf5422d4c6680b654354b3de52e668fbb4a8e4cb7668 done
+#8 DONE 5.4s
+
+#9 [api base 2/3] RUN corepack enable && apt-get update && apt-get install -y --no-install-recommends openssl   && rm -rf /var/lib/apt/lists/*
+#9 ...
+
+#10 [web base 2/3] RUN corepack enable
+#10 DONE 0.6s
+
+#9 [api base 2/3] RUN corepack enable && apt-get update && apt-get install -y --no-install-recommends openssl   && rm -rf /var/lib/apt/lists/*
+#9 0.708 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 0.729 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 ...
+
+#11 [web base 3/3] WORKDIR /app
+#11 DONE 0.3s
+
+#9 [api base 2/3] RUN corepack enable && apt-get update && apt-get install -y --no-install-recommends openssl   && rm -rf /var/lib/apt/lists/*
+#9 0.743 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#9 0.775 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#9 0.930 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#9 0.951 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [380 kB]
+#9 ...
+
+#12 [web build 1/7] COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+#12 DONE 0.4s
+
+#13 [web build 2/7] COPY packages/shared/package.json packages/shared/
+#13 DONE 0.3s
+
+#9 [api base 2/3] RUN corepack enable && apt-get update && apt-get install -y --no-install-recommends openssl   && rm -rf /var/lib/apt/lists/*
+#9 1.652 Fetched 9418 kB in 1s (9443 kB/s)
+#9 1.652 Reading package lists...
+#9 ...
+
+#14 [web build 3/7] COPY apps/web/package.json apps/web/
+#14 DONE 0.3s
+
+#15 [web build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/web...
+#15 0.656 ! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-9.15.9.tgz
+#15 ...
+
+#9 [api base 2/3] RUN corepack enable && apt-get update && apt-get install -y --no-install-recommends openssl   && rm -rf /var/lib/apt/lists/*
+#9 1.652 Reading package lists...
+#9 2.128 Reading package lists...
+#9 2.555 Building dependency tree...
+#9 2.694 Reading state information...
+#9 2.791 The following additional packages will be installed:
+#9 2.791   libssl3
+#9 2.791 Suggested packages:
+#9 2.791   ca-certificates
+#9 2.805 The following NEW packages will be installed:
+#9 2.805   libssl3 openssl
+#9 2.832 0 upgraded, 2 newly installed, 0 to remove and 0 not upgraded.
+#9 2.832 Need to get 3482 kB of archives.
+#9 2.832 After this operation, 8558 kB of additional disk space will be used.
+#9 2.832 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#9 2.878 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
+#9 2.969 debconf: delaying package configuration, since apt-utils is not installed
+#9 2.985 Fetched 3482 kB in 0s (39.3 MB/s)
+#9 2.998 Selecting previously unselected package libssl3:amd64.
+#9 2.998 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6096 files and directories currently installed.)
+#9 2.999 Preparing to unpack .../libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#9 3.002 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#9 3.112 Selecting previously unselected package openssl.
+#9 3.112 Preparing to unpack .../openssl_3.0.22-1~deb12u2_amd64.deb ...
+#9 3.113 Unpacking openssl (3.0.22-1~deb12u2) ...
+#9 3.187 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#9 3.190 Setting up openssl (3.0.22-1~deb12u2) ...
+#9 3.194 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#9 DONE 3.2s
+
+#16 [api base 3/3] WORKDIR /app
+#16 DONE 0.3s
+
+#15 [web build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/web...
+#15 ...
+
+#17 [api build 1/7] COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+#17 DONE 0.6s
+
+#18 [api build 2/7] COPY packages/shared/package.json packages/shared/
+#18 DONE 0.6s
+
+#15 [web build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/web...
+#15 ...
+
+#19 [api build 3/7] COPY apps/api/package.json apps/api/
+#19 DONE 0.9s
+
+#20 [api build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/api...
+#20 ...
+
+#15 [web build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/web...
+#15 4.292 /usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:13170
+#15 4.292     throw new Error(
+#15 4.292           ^
+#15 4.292 
+#15 4.292 Error: Error when performing the request to https://registry.npmjs.org/pnpm/-/pnpm-9.15.9.tgz; for troubleshooting help, see https://github.com/nodejs/corepack#troubleshooting
+#15 4.292     at fetch (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:13170:11)
+#15 4.292     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+#15 4.292     at async fetchUrlStream (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:13200:20)
+#15 4.292     at async download (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:13352:18)
+#15 4.292     at async installVersion (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:13466:55)
+#15 4.292     at async Engine.ensurePackageManager (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:13994:32)
+#15 4.292     at async Engine.executePackageManagerRequest (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:14111:25)
+#15 4.292     at async Object.runMain (/usr/local/lib/node_modules/corepack/dist/lib/corepack.cjs:14838:7) {
+#15 4.292   [cause]: [TypeError: fetch failed] {
+#15 4.292     [cause]: AggregateError [ECONNREFUSED]: 
+#15 4.292         at internalConnectMultiple (node:net:1492:18)
+#15 4.292         at afterConnectMultiple (node:net:2161:7) {
+#15 4.292       code: 'ECONNREFUSED',
+#15 4.292       [errors]: [
+#15 4.292         Error: connect ECONNREFUSED 104.16.3.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at afterConnectMultiple (node:net:2154:16) {
+#15 4.292           errno: -111,
+#15 4.292           code: 'ECONNREFUSED',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.3.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ECONNREFUSED 104.16.1.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at afterConnectMultiple (node:net:2154:16) {
+#15 4.292           errno: -111,
+#15 4.292           code: 'ECONNREFUSED',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.1.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ECONNREFUSED 104.16.11.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at afterConnectMultiple (node:net:2154:16) {
+#15 4.292           errno: -111,
+#15 4.292           code: 'ECONNREFUSED',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.11.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ECONNREFUSED 104.16.6.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at afterConnectMultiple (node:net:2154:16) {
+#15 4.292           errno: -111,
+#15 4.292           code: 'ECONNREFUSED',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.6.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ECONNREFUSED 104.16.8.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at afterConnectMultiple (node:net:2154:16) {
+#15 4.292           errno: -111,
+#15 4.292           code: 'ECONNREFUSED',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.8.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ETIMEDOUT 104.16.2.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at Timeout.internalConnectMultipleTimeout (node:net:2183:38)
+#15 4.292             at listOnTimeout (node:internal/timers:687:11)
+#15 4.292             at process.processTimers (node:internal/timers:618:7) {
+#15 4.292           errno: -110,
+#15 4.292           code: 'ETIMEDOUT',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.2.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ETIMEDOUT 104.16.9.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at Timeout.internalConnectMultipleTimeout (node:net:2183:38)
+#15 4.292             at listOnTimeout (node:internal/timers:687:11)
+#15 4.292             at process.processTimers (node:internal/timers:618:7) {
+#15 4.292           errno: -110,
+#15 4.292           code: 'ETIMEDOUT',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.9.34',
+#15 4.292           port: 443
+#15 4.292         },
+#15 4.292         Error: connect ECONNREFUSED 104.16.10.34:443
+#15 4.292             at createConnectionError (node:net:2124:14)
+#15 4.292             at afterConnectMultiple (node:net:2154:16) {
+#15 4.292           errno: -111,
+#15 4.292           code: 'ECONNREFUSED',
+#15 4.292           syscall: 'connect',
+#15 4.292           address: '104.16.10.34',
+#15 4.292           port: 443
+#15 4.292         }
+#15 4.292       ]
+#15 4.292     }
+#15 4.292   }
+#15 4.292 }
+#15 4.293 
+#15 4.293 Node.js v24.22.3
+#15 ERROR: process "/bin/sh -c pnpm install --frozen-lockfile --filter @pt/web..." did not complete successfully: exit code: 1
+
+#20 [api build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/api...
+#20 CANCELED
+------
+ > [web build 4/7] RUN pnpm install --frozen-lockfile --filter @pt/web...:
+4.292           syscall: 'connect',
+4.292           address: '104.16.10.34',
+4.292           port: 443
+4.292         }
+4.292       ]
+4.292     }
+4.292   }
+4.292 }
+4.293 
+4.293 Node.js v24.22.3
+------
+Dockerfile:10
+
+--------------------
+
+   8 |     COPY packages/shared/package.json packages/shared/
+
+   9 |     COPY apps/web/package.json apps/web/
+
+  10 | >>> RUN pnpm install --frozen-lockfile --filter @pt/web...
+
+  11 |     COPY packages/shared packages/shared
+
+  12 |     COPY apps/web apps/web
+
+--------------------
+
+target web: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile --filter @pt/web..." did not complete successfully: exit code: 1
+

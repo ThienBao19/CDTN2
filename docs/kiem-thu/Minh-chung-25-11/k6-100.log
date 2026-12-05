@@ -1,0 +1,325 @@
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration{name:status_view}
+    ✓ 'p(95)<2000' p(95)=892.04ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    notify_visible_ms
+    ✓ 'p(95)<5000' p(95)=2.02s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 104     2.369586/s
+    checks_succeeded...: 100.00% 104 out of 104
+    checks_failed......: 0.00%   0 out of 104
+
+    ✓ đổi trạng thái thành công
+    ✓ người nhà nhận đủ 4 thông báo
+
+    CUSTOM
+    notify_visible_ms..............: avg=807.88ms min=30ms     med=885ms    max=2.31s  p(90)=1.39s    p(95)=2.02s   
+    status_change_ms...............: avg=476.42ms min=129.06ms med=381.25ms max=1.01s  p(90)=878.02ms p(95)=946.05ms
+
+    HTTP
+    http_req_duration..............: avg=193.1ms  min=2.14ms   med=72.5ms   max=1.8s   p(90)=652.84ms p(95)=819.87ms
+      { expected_response:true }...: avg=193.1ms  min=2.14ms   med=72.5ms   max=1.8s   p(90)=652.84ms p(95)=819.87ms
+      { name:status_view }.........: avg=260.3ms  min=5.07ms   med=115.33ms max=1.68s  p(90)=766.44ms p(95)=892.04ms
+    http_req_failed................: 0.00%  0 out of 4831
+    http_reqs......................: 4831   110.071844/s
+
+    EXECUTION
+    iteration_duration.............: avg=32.46s   min=32.02s   med=32.29s   max=33.94s p(90)=32.94s   p(95)=33.01s  
+    iterations.....................: 101    2.301233/s
+    vus............................: 1      min=0         max=101
+    vus_max........................: 101    min=101       max=101
+
+    NETWORK
+    data_received..................: 8.1 MB 185 kB/s
+    data_sent......................: 1.9 MB 43 kB/s
+
+
+
+{
+    "root_group": {
+        "groups": {},
+        "checks": {
+                "đổi trạng thái thành công": {
+                    "passes": 4,
+                    "fails": 0,
+                    "name": "đổi trạng thái thành công",
+                    "path": "::đổi trạng thái thành công",
+                    "id": "f692237243e2f9e8763ce2b5364873f3"
+                },
+                "người nhà nhận đủ 4 thông báo": {
+                    "name": "người nhà nhận đủ 4 thông báo",
+                    "path": "::người nhà nhận đủ 4 thông báo",
+                    "id": "5bd697a9a925d403d96a02a19f3316ea",
+                    "passes": 100,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "metrics": {
+        "http_req_sending": {
+            "avg": 0.08541588553094634,
+            "min": 0.003756,
+            "med": 0.012509,
+            "max": 80.328993,
+            "p(90)": 0.040772,
+            "p(95)": 0.11777750000000001
+        },
+        "http_req_receiving": {
+            "med": 0.061242,
+            "max": 42.883315,
+            "p(90)": 0.15221,
+            "p(95)": 0.2640585,
+            "avg": 0.13632084640861097,
+            "min": 0.012819
+        },
+        "vus_max": {
+            "value": 101,
+            "min": 101,
+            "max": 101
+        },
+        "iterations": {
+            "count": 101,
+            "rate": 2.301232920659526
+        },
+        "http_req_waiting": {
+            "max": 1806.502132,
+            "p(90)": 652.771459,
+            "p(95)": 819.7815485000001,
+            "avg": 192.8833611016348,
+            "min": 2.083412,
+            "med": 72.075283
+        },
+        "vus": {
+            "value": 1,
+            "min": 0,
+            "max": 101
+        },
+        "data_received": {
+            "count": 8119139,
+            "rate": 184990.39558624418
+        },
+        "http_req_connecting": {
+            "avg": 0.2140378561374456,
+            "min": 0,
+            "med": 0,
+            "max": 68.493831,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_reqs": {
+            "count": 4831,
+            "rate": 110.07184395748683
+        },
+        "data_sent": {
+            "count": 1896970,
+            "rate": 43221.48330201486
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 104,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "notify_visible_ms": {
+            "max": 2310,
+            "p(90)": 1392,
+            "p(95)": 2020.1999999999998,
+            "avg": 807.885,
+            "min": 30,
+            "med": 885,
+            "thresholds": {
+                "p(95)<5000": false
+            }
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 4831,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(90)": 652.845121,
+            "p(95)": 819.875616,
+            "avg": 193.10509783357392,
+            "min": 2.142391,
+            "med": 72.503915,
+            "max": 1806.62752
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0
+        },
+        "http_req_duration": {
+            "avg": 193.10509783357392,
+            "min": 2.142391,
+            "med": 72.503915,
+            "max": 1806.62752,
+            "p(90)": 652.845121,
+            "p(95)": 819.875616
+        },
+        "status_change_ms": {
+            "avg": 476.42138725000007,
+            "min": 129.06858,
+            "med": 381.2589365,
+            "max": 1014.099096,
+            "p(90)": 878.0204583000001,
+            "p(95)": 946.05977715
+        },
+        "iteration_duration": {
+            "max": 33940.677401,
+            "p(90)": 32943.766261,
+            "p(95)": 33010.108194,
+            "avg": 32467.63278884158,
+            "min": 32029.61027,
+            "med": 32294.847762
+        },
+        "http_req_duration{name:status_view}": {
+            "avg": 260.30814056531113,
+            "min": 5.071368,
+            "med": 115.33364549999999,
+            "max": 1686.023983,
+            "p(90)": 766.4437449000001,
+            "p(95)": 892.0443883499997,
+            "thresholds": {
+                "p(95)<2000": false
+            }
+        },
+        "http_req_blocked": {
+            "avg": 0.2620085319809574,
+            "min": 0.000811,
+            "med": 0.003866,
+            "max": 97.388912,
+            "p(90)": 0.008393,
+            "p(95)": 0.021998
+        }
+    },
+    "setup_data": {
+        "families": [
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>",
+            "<JWT đã ẩn>"
+        ],
+        "staff": "<JWT đã ẩn>",
+        "surgeryId": "f0ededdb-6a1b-46fa-850d-a54cd6a86cbb"
+    }
+}

@@ -1,0 +1,211 @@
+
+Running 23 tests using 1 worker
+
+(node:13703) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13703) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [chromium] › tests/01-luong-chinh.spec.ts:17:7 › Luồng chính nhân viên và người nhà › TC-16: nhân viên tạo bệnh nhân mới và ca phẫu thuật (6.7s)
+  -   2 [chromium] › tests/01-luong-chinh.spec.ts:34:7 › Luồng chính nhân viên và người nhà › UC-01: nhân viên đăng ký người nhà (SĐT + họ tên)
+  -   3 [chromium] › tests/01-luong-chinh.spec.ts:42:7 › Luồng chính nhân viên và người nhà › TC-03: người nhà vào xem bằng SĐT + họ tên + tên bệnh nhân (không mật khẩu)
+  -   4 [chromium] › tests/01-luong-chinh.spec.ts:55:7 › Luồng chính nhân viên và người nhà › TC-01: nhân viên chuyển trạng thái có bước xác nhận
+  -   5 [chromium] › tests/01-luong-chinh.spec.ts:65:7 › Luồng chính nhân viên và người nhà › TC-26: màn hình người nhà tự cập nhật ngay (SSE)
+  -   6 [chromium] › tests/01-luong-chinh.spec.ts:70:7 › Luồng chính nhân viên và người nhà › TC-24: đổi giờ mổ → người nhà nhận thông báo đổi lịch
+  -   7 [chromium] › tests/01-luong-chinh.spec.ts:81:7 › Luồng chính nhân viên và người nhà › TC-08: nhân viên gỡ quyền → người nhà không xem được nữa
+(node:14198) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14198) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   8 [chromium] › tests/02-loi-va-phien.spec.ts:5:7 › Trường hợp lỗi và bảo vệ phiên › TC-12: nhân viên đăng nhập sai mật khẩu báo lỗi rõ ràng (3.5s)
+  ✓   9 [chromium] › tests/02-loi-va-phien.spec.ts:14:7 › Trường hợp lỗi và bảo vệ phiên › người nhà gõ không dấu, viết hoa thường lẫn lộn vẫn vào được (4.1s)
+  ✓  10 [chromium] › tests/02-loi-va-phien.spec.ts:22:7 › Trường hợp lỗi và bảo vệ phiên › TC-04: sai tên bệnh nhân thì không vào được (1.7s)
+  ✓  11 [chromium] › tests/02-loi-va-phien.spec.ts:29:7 › Trường hợp lỗi và bảo vệ phiên › TC-05: nhập sai 5 lần thì bị tạm khóa (8.4s)
+  ✘  12 [chromium] › tests/02-loi-va-phien.spec.ts:40:7 › Trường hợp lỗi và bảo vệ phiên › TC-40: người nhà không dùng được trang đăng nhập nhân viên (6.6s)
+(node:14697) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14697) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  13 [chromium] › tests/02-loi-va-phien.spec.ts:51:7 › Trường hợp lỗi và bảo vệ phiên › TC-41: nhân viên không thao tác 30 phút thì tự đăng xuất (4.5s)
+(node:15158) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15158) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 [chromium] › tests/02-loi-va-phien.spec.ts:63:7 › Trường hợp lỗi và bảo vệ phiên › TC-14: trang nội bộ yêu cầu đăng nhập; trang người nhà dẫn về /nguoi-nha (5.9s)
+  ✓  15 [chromium] › tests/03-quan-tri.spec.ts:9:7 › Trang quản trị (FR-11, FR-12) › TC-27 + TC-28: tạo tài khoản nhân viên rồi khóa (10.6s)
+  ✓  16 [chromium] › tests/03-quan-tri.spec.ts:24:7 › Trang quản trị (FR-11, FR-12) › TC-29: danh mục phòng và nội dung thông báo (13.0s)
+  ✓  17 [chromium] › tests/03-quan-tri.spec.ts:30:7 › Trang quản trị (FR-11, FR-12) › TC-30: nhật ký truy cập lọc theo hành động (12.1s)
+  ✘  18 [chromium] › tests/04-man-hinh-demo.spec.ts:6:7 › Màn hình demo cho báo cáo › trang chủ và danh sách ca của nhân viên (1.0m)
+(node:16667) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16667) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  19 [chromium] › tests/04-man-hinh-demo.spec.ts:17:7 › Màn hình demo cho báo cáo › ứng dụng người nhà trên điện thoại (7.1s)
+  ✓  20 [chromium] › tests/07-am-bao-va-phien.spec.ts:63:7 › Âm báo, chuông khi kết thúc và giữ phiên người nhà › TC-52: mở lại app khi phiên còn hạn thì vào thẳng màn hình theo dõi (4.1s)
+  ✓  21 [chromium] › tests/07-am-bao-va-phien.spec.ts:75:7 › Âm báo, chuông khi kết thúc và giữ phiên người nhà › TC-53: xong một giai đoạn thì kêu âm báo ngắn và rung (465ms)
+  ✓  22 [chromium] › tests/07-am-bao-va-phien.spec.ts:84:7 › Âm báo, chuông khi kết thúc và giữ phiên người nhà › TC-54: ca kết thúc thì chuông reo, rung liên tục tới khi bấm tắt (5.2s)
+{"valid":false,"submitted":0,"before":2,"after":2}
+  ✘  23 [chromium] › tests/retest-audit.spec.ts:4:5 › TC_IN_QTV_NN_03: đăng nhập nhân viên bằng số điện thoại người nhà và kiểm tra nhật ký (5.6s)
+
+
+  1) [chromium] › tests/01-luong-chinh.spec.ts:17:7 › Luồng chính nhân viên và người nhà › TC-16: nhân viên tạo bệnh nhân mới và ca phẫu thuật 
+
+    Error: [2mexpect([22m[31mpage[39m[2m).[22mtoHaveURL[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Expected pattern: [32m/\/staff\/ca\//[39m
+    Received string:  [31m"http://127.0.0.1:18080/staff/ca-moi"[39m
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toHaveURL" with timeout 5000ms[22m
+    [2m    8 × unexpected value "http://127.0.0.1:18080/staff/ca-moi"[22m
+
+
+      26 |     await staff.getByLabel('Phòng mổ').selectOption({ label: 'Phòng mổ 2' });
+      27 |     await staff.getByRole('button', { name: 'Tạo ca' }).click();
+    > 28 |     await expect(staff).toHaveURL(/\/staff\/ca\//);
+         |                         ^
+      29 |     await expect(staff.getByRole('button', { name: /Chuyển sang: Đang chuẩn bị/ })).toBeVisible();
+      30 |     surgeryUrl = staff.url();
+      31 |     await evidence(staff, 'TC-16');
+        at /workspace/work/project/CDTN2-main/e2e/tests/01-luong-chinh.spec.ts:28:25
+
+    Error Context: ../../../ui-retry-traces/01-luong-chinh-Luồng-chính-ed62a-h-nhân-mới-và-ca-phẫu-thuật-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../../ui-retry-traces/01-luong-chinh-Luồng-chính-ed62a-h-nhân-mới-và-ca-phẫu-thuật-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../../ui-retry-traces/01-luong-chinh-Luồng-chính-ed62a-h-nhân-mới-và-ca-phẫu-thuật-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests/02-loi-va-phien.spec.ts:40:7 › Trường hợp lỗi và bảo vệ phiên › TC-40: người nhà không dùng được trang đăng nhập nhân viên 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('p[role=alert]')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('p[role=alert]')[22m
+
+
+      44 |     await family.getByLabel('Mật khẩu').fill('bat-ky');
+      45 |     await family.getByRole('button', { name: 'Đăng nhập' }).click();
+    > 46 |     await expect(appAlert(family)).toBeVisible();
+         |                                    ^
+      47 |     await expect(family.getByRole('link', { name: 'Vào xem bằng số điện thoại' })).toBeVisible();
+      48 |     await evidence(family, 'TC-40');
+      49 |   });
+        at /workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts:46:36
+
+    Error Context: ../../../ui-retry-traces/02-loi-va-phien-Trường-hợp-d98de-c-trang-đăng-nhập-nhân-viên-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../../ui-retry-traces/02-loi-va-phien-Trường-hợp-d98de-c-trang-đăng-nhập-nhân-viên-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../../ui-retry-traces/02-loi-va-phien-Trường-hợp-d98de-c-trang-đăng-nhập-nhân-viên-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › tests/02-loi-va-phien.spec.ts:51:7 › Trường hợp lỗi và bảo vệ phiên › TC-41: nhân viên không thao tác 30 phút thì tự đăng xuất 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Ca phẫu thuật')
+    Expected: visible
+    Error: strict mode violation: getByText('Ca phẫu thuật') resolved to 2 elements:
+        1) <span>Ca phẫu thuật</span> aka getByRole('link', { name: 'Ca phẫu thuật' })
+        2) <h1 class="text-2xl font-bold">Ca phẫu thuật</h1> aka getByRole('heading', { name: 'Ca phẫu thuật' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 15000ms[22m
+    [2m  - waiting for getByText('Ca phẫu thuật')[22m
+
+
+      52 |     await page.clock.install();
+      53 |     await login(page, STAFF);
+    > 54 |     await expect(page.getByText('Ca phẫu thuật')).toBeVisible();
+         |                                                   ^
+      55 |     await page.clock.fastForward('31:00');
+      56 |     await expect(page).toHaveURL(/dang-nhap\?het-phien=1/, { timeout: 10_000 });
+      57 |     await expect(page.getByText(/Phiên làm việc đã kết thúc do không hoạt động/)).toBeVisible();
+        at /workspace/work/project/CDTN2-main/e2e/tests/02-loi-va-phien.spec.ts:54:51
+
+    Error Context: ../../../ui-retry-traces/02-loi-va-phien-Trường-hợp-33f23-ác-30-phút-thì-tự-đăng-xuất-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../../ui-retry-traces/02-loi-va-phien-Trường-hợp-33f23-ác-30-phút-thì-tự-đăng-xuất-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../../ui-retry-traces/02-loi-va-phien-Trường-hợp-33f23-ác-30-phút-thì-tự-đăng-xuất-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › tests/04-man-hinh-demo.spec.ts:6:7 › Màn hình demo cho báo cáo › trang chủ và danh sách ca của nhân viên 
+
+    [31mTest timeout of 60000ms exceeded.[39m
+
+    Error: locator.click: Test timeout of 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('link', { name: /DEMO-002/ })[22m
+
+
+      10 |     await expect(page.getByText('DEMO-001', { exact: true }).filter({ visible: true })).toBeVisible();
+      11 |     await evidence(page, 'demo-02-nhan-vien-danh-sach-ca');
+    > 12 |     await page.getByRole('row', { name: /DEMO-002/ }).getByRole('link', { name: /Chi tiết/ }).click();
+         |                                                        ^
+      13 |     await expect(page.getByText('Lịch sử trạng thái')).toBeVisible();
+      14 |     await evidence(page, 'demo-03-nhan-vien-chi-tiet-ca');
+      15 |   });
+        at /workspace/work/project/CDTN2-main/e2e/tests/04-man-hinh-demo.spec.ts:12:56
+
+    Error Context: ../../../ui-retry-traces/04-man-hinh-demo-Màn-hình--f03b1--danh-sách-ca-của-nhân-viên-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../../ui-retry-traces/04-man-hinh-demo-Màn-hình--f03b1--danh-sách-ca-của-nhân-viên-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../../ui-retry-traces/04-man-hinh-demo-Màn-hình--f03b1--danh-sách-ca-của-nhân-viên-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › tests/retest-audit.spec.ts:4:5 › TC_IN_QTV_NN_03: đăng nhập nhân viên bằng số điện thoại người nhà và kiểm tra nhật ký 
+
+    Error: Form phải cho gửi SĐT để API xử lý và ghi nhật ký
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      29 |   await page.goto('/admin/nhat-ky');
+      30 |   await evidence(page, 'TC_IN_QTV_NN_03-nhat-ky');
+    > 31 |   expect(valid, 'Form phải cho gửi SĐT để API xử lý và ghi nhật ký').toBeTruthy();
+         |                                                                      ^
+      32 |   await expect(page).toHaveURL(/nhat-ky/);
+      33 |   expect(after).toBe(before + 1);
+      34 | });
+        at /workspace/work/project/CDTN2-main/e2e/tests/retest-audit.spec.ts:31:70
+
+    Error Context: ../../../ui-retry-traces/retest-audit-TC-IN-QTV-NN--99187-ười-nhà-và-kiểm-tra-nhật-ký-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../../ui-retry-traces/retest-audit-TC-IN-QTV-NN--99187-ười-nhà-và-kiểm-tra-nhật-ký-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../../ui-retry-traces/retest-audit-TC-IN-QTV-NN--99187-ười-nhà-và-kiểm-tra-nhật-ký-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5 failed
+    [chromium] › tests/01-luong-chinh.spec.ts:17:7 › Luồng chính nhân viên và người nhà › TC-16: nhân viên tạo bệnh nhân mới và ca phẫu thuật 
+    [chromium] › tests/02-loi-va-phien.spec.ts:40:7 › Trường hợp lỗi và bảo vệ phiên › TC-40: người nhà không dùng được trang đăng nhập nhân viên 
+    [chromium] › tests/02-loi-va-phien.spec.ts:51:7 › Trường hợp lỗi và bảo vệ phiên › TC-41: nhân viên không thao tác 30 phút thì tự đăng xuất 
+    [chromium] › tests/04-man-hinh-demo.spec.ts:6:7 › Màn hình demo cho báo cáo › trang chủ và danh sách ca của nhân viên 
+    [chromium] › tests/retest-audit.spec.ts:4:5 › TC_IN_QTV_NN_03: đăng nhập nhân viên bằng số điện thoại người nhà và kiểm tra nhật ký 
+  6 did not run
+  12 passed (3.1m)

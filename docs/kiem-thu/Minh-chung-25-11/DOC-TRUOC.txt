@@ -1,0 +1,24 @@
+KIỂM THỬ LẠI CDTN2 — 25/11/2026
+
+Nguồn chạy: CDTN2-main.zip. Cấu trúc tài liệu: test cdtn2.zip. Giờ báo cáo: Việt Nam.
+SHA-256 của mã nguồn ZIP: 852cdc8c24bd80888be6ccc3892edd0628c5751f2e9ed37fdfe35ebab6eda126
+Mở Ket-qua-kiem-thu.xlsx để xem tổng hợp và Bug log. IntegrationTest.xlsx chứa ca tích hợp. FunctionalTest chứa 20 bảng ca chức năng theo vai trò. ReqProfile.xlsx chứa hồ sơ yêu cầu và số đo phi chức năng.
+
+Tổng hợp: 55 ca, 49 đạt, 1 không đạt, 5 chưa test.
+Tích hợp: 25 ca, 16 đạt, 2 không đạt, 7 chưa test.
+Chức năng: 86 ca, 56 đạt, 1 không đạt, 29 chưa test.
+Các bảng có thể tham chiếu cùng một lần chạy tự động, vì vậy không cộng số ca giữa ba nhóm.
+
+Unit 55/55, API e2e 57/57, độ phủ dòng 89.02% (yêu cầu >90%).
+Playwright Chromium: 21 đạt, 2 không đạt, 0 bỏ qua, 0 không ổn định.
+100 VU qua nginx: p95 thấy thông báo 2020 ms, p95 API trạng thái 892 ms, lỗi HTTP 0.00% trên 4,831 request, kiểm tra đạt 100.00%.
+500 VU qua nginx: p95 thấy thông báo 3232 ms, p95 API trạng thái 1669 ms, lỗi HTTP 0.00% trên 15,343 request, kiểm tra đạt 100.00%.
+Chạy backup.sh --once trong môi trường PostgreSQL kiểm thử: tạo bản nén, kiểm tra gzip, khôi phục 11 bảng vào CSDL riêng và xác nhận nhánh CSDL không tồn tại báo lỗi.
+Bị chặn ở bước build image: Corepack trong Docker không kết nối được npm registry. Kiểm tra cục bộ: PostgreSQL và nginx chạy trong Docker, NestJS và Next.js chạy trên máy kiểm thử; /api/health báo database up.
+
+Trong bản chạy lại Playwright, điều chỉnh bộ chọn cho nút Bệnh nhân mới, nút Đăng ký người nhà, tiêu đề, phần tử hiển thị và thời gian chờ, đồng thời tách các ca độc lập để tránh bỏ qua vì ca trước thất bại. Không thay đổi mã ứng dụng. Sơ đồ báo cáo và ảnh tổng hợp dựng sẵn không tính vào kết quả chức năng.
+Web dùng Next.js dev qua nginx, API chạy từ bản build NestJS và dữ liệu seed giả lập trên PostgreSQL 16. Kịch bản k6 đo thông báo bằng polling. FCM và thiết bị thật chưa được kiểm thử.
+Ca có kiểm tra một phần hoặc bị chặn được ghi “Chưa test” kèm lý do. Ca có kết quả trái kỳ vọng được ghi “Không đạt”, kèm kịch bản và minh chứng.
+Minh-chung-25-11 chứa log và ảnh mới. test_img, các ảnh GUI nhúng sẵn và trang “Kết quả đợt trước” giữ nội dung lịch sử từ mẫu.
+
+BUG-19 vẫn tái hiện. Trình duyệt chặn gửi SĐT trong ô Email; 0 request đăng nhập, nhật ký LOGIN_FAILED không tăng.
