@@ -18,8 +18,8 @@ module.exports = () => [
   ], [2.2, 3, 5.6]),
   h2('4.3. Tổ chức mã nguồn'),
   ...bullets([
-    '**apps/api** – NestJS: các module auth, patients, surgeries (kèm đổi trạng thái), family (người nhà vào xem, nhân viên đăng ký người nhà), links, my (API cho người nhà), notifications, events (SSE), devices, admin, audit; khoảng 3 900 dòng mã và 1 200 dòng test e2e.',
-    '**apps/web** – Next.js: trang người nhà (/nguoi-nha, /theo-doi, /thong-bao, /cai-dat), nhân viên (/staff), quản trị (/admin); khoảng 2 300 dòng.',
+    '**apps/api** – NestJS: các module auth, patients, surgeries (đổi trạng thái, thời gian dự kiến, thông báo quá giờ), family (người nhà vào xem, nhân viên đăng ký người nhà), links, my (API cho người nhà), notifications, events (SSE), devices, statuses, admin (kèm thống kê), audit.',
+    '**apps/web** – Next.js: trang người nhà (/nguoi-nha, /theo-doi, /thong-bao, /cai-dat), nhân viên (/staff), quản trị (/admin, /admin/thong-ke); giao diện riêng cho desktop và điện thoại.',
     '**packages/shared** – hằng số dùng chung (vai trò, 5 trạng thái mặc định).',
     '**deploy/** – docker-compose, cấu hình nginx, script sao lưu; **loadtest/** – kịch bản k6; **e2e/** – kịch bản Playwright.',
   ]),

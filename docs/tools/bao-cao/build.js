@@ -12,6 +12,7 @@ const footer = new Footer({
 });
 
 const cover = require('./c0')();
+const COVER_LEN = require('./c0').coverLength(); // trang bìa không đánh số trang
 const body = [
   ...require('./c1')(),
   ...require('./c2')(),
@@ -42,8 +43,8 @@ const doc = new Document({
     config: [{ reference: 'bullets', levels: [{ level: 0, format: LevelFormat.BULLET, text: '–', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 720, hanging: 360 } } } }] }],
   },
   sections: [
-    { properties: { page }, children: cover.slice(0, 13) },
-    { properties: { page }, footers: { default: footer }, children: [...cover.slice(13), ...body] },
+    { properties: { page }, children: cover.slice(0, COVER_LEN) },
+    { properties: { page }, footers: { default: footer }, children: [...cover.slice(COVER_LEN), ...body] },
   ],
 });
 

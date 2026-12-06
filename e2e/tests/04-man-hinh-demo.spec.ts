@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { DEMO_FAMILY, evidence, familyEnter, login, mobilePage, STAFF } from './helpers';
+import { ADMIN, DEMO_FAMILY, evidence, familyEnter, login, mobilePage, STAFF } from './helpers';
 
 // Ảnh các màn hình chính với dữ liệu demo, dùng cho báo cáo và slide
 test.describe.serial('Màn hình demo cho báo cáo', () => {
@@ -7,11 +7,19 @@ test.describe.serial('Màn hình demo cho báo cáo', () => {
     await page.goto('/');
     await evidence(page, 'demo-01-trang-chu');
     await login(page, STAFF);
-    await expect(page.getByText('DEMO-001')).toBeVisible();
+    await expect(page.getByText('DEMO-001').filter({ visible: true }).first()).toBeVisible();
     await evidence(page, 'demo-02-nhan-vien-danh-sach-ca');
-    await page.getByRole('link', { name: /DEMO-002/ }).click();
+    await page.getByRole('row', { name: /DEMO-002/ }).getByRole('link', { name: /Chi tiết/ }).click();
     await expect(page.getByText('Lịch sử trạng thái')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Thời gian dự kiến' })).toBeVisible();
     await evidence(page, 'demo-03-nhan-vien-chi-tiet-ca');
+  });
+
+  test('trang thống kê của quản trị viên', async ({ page }) => {
+    await login(page, ADMIN);
+    await page.goto('/admin/thong-ke');
+    await expect(page.getByRole('heading', { name: 'Thời gian trung bình từng giai đoạn' })).toBeVisible();
+    await evidence(page, 'demo-08-quan-tri-thong-ke');
   });
 
   test('ứng dụng người nhà trên điện thoại', async ({ browser }) => {

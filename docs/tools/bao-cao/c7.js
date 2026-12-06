@@ -21,7 +21,7 @@ module.exports = () => [
   ]),
   p('Tài khoản có sẵn: admin@benhvien.test (quản trị viên) và nhanvien1@benhvien.test, nhanvien2@benhvien.test, nhanvien3@benhvien.test (nhân viên y tế); mật khẩu là giá trị SEED_PASSWORD trong file cấu hình, không ghi trong mã nguồn. Người nhà không có tài khoản; dữ liệu demo có sẵn người nhà số 0901234567 – Nguyễn Thị Mai, vào xem bằng họ tên bệnh nhân Nguyễn Văn An hoặc Trần Thị Bích.'),
   h2('7.3. Sao lưu và khôi phục'),
-  p('Nhóm đã thử khôi phục bản sao lưu vào một CSDL tạm: đủ 12 bảng cùng toàn bộ tài khoản, ca phẫu thuật và lịch sử. Nhánh lỗi cũng được kiểm tra: khi pg_dump thất bại, script báo “Sao lưu thất bại” và không để lại file rỗng.'),
+  p('Nhóm đã thử khôi phục bản sao lưu vào một CSDL tạm: đủ 11 bảng (10 bảng dữ liệu và bảng lịch sử migration) cùng toàn bộ tài khoản, ca phẫu thuật và lịch sử; thử lại ngày 25–26/11/2026 cho kết quả tương tự. Nhánh lỗi cũng được kiểm tra: khi pg_dump thất bại, script báo “Sao lưu thất bại” và không để lại file rỗng.'),
   ...img('kiem-thu/anh/KQ-07-sao-luu-khoi-phuc.png', 'Sao lưu tự động và thử khôi phục', 14),
   h2('7.4. Phương án dự phòng khi báo cáo'),
   ...bullets([
