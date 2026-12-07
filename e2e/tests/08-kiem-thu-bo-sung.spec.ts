@@ -278,9 +278,12 @@ test.describe.serial('Kiểm thử bổ sung 06/12/2026 – người nhà', () =
     note('TC_NN_TB_01', `Tab Thông báo liệt kê ${await items.count()} thông báo đổi trạng thái (mới nhất ở trên), mỗi dòng có nội dung và giờ; thanh điều hướng có huy hiệu số chưa đọc.`);
     await family.getByRole('button', { name: 'Đánh dấu đã đọc tất cả' }).click();
     await expect(family.getByRole('button', { name: 'Đánh dấu đã đọc tất cả' })).toBeHidden();
-    const after = await readNav();
+    await family.getByRole('button', { name: 'Mở menu' }).click();
+    await expect(nav.getByRole('link', { name: /Thông báo/ })).toHaveText(/^\W*Thông báo$/);
+    const after = (await nav.textContent())?.replace(/\s+/g, ' ').trim();
     await evidence(family, 'TC_NN_TB_04');
-    note('TC_NN_TB_04', `Nhấn 'Đánh dấu đã đọc tất cả' → nút biến mất, thông báo chuyển sang đã đọc; thanh điều hướng sau đó: "${after}".`);
+    await family.getByRole('button', { name: 'Đóng menu' }).click();
+    note('TC_NN_TB_04', `Nhấn 'Đánh dấu đã đọc tất cả' → nút biến mất, thông báo chuyển sang đã đọc; huy hiệu số ở mục Thông báo mất ngay, menu sau đó: "${after}" (BUG-20 đã sửa).`);
     await family.close();
   });
 

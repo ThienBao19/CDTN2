@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BrandLogo } from "@/components/brand-logo";
+import { useNotificationsChanged } from "@/lib/notification-sync";
 import type { NotificationList } from "@/lib/types";
 import { useEvents } from "@/lib/use-events";
 import { usePolling } from "@/lib/use-polling";
@@ -23,6 +24,7 @@ export function FamilySidebar() {
   useEvents((e) => {
     if (e.type === "notification.created") void reload();
   });
+  useNotificationsChanged(() => void reload());
   const unread = data?.unreadCount ?? 0;
 
   // Tự đóng menu khi chuyển trang.

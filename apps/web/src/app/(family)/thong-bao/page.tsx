@@ -5,6 +5,7 @@ import { AppHeader } from "@/components/app-header";
 import { Button, ErrorText } from "@/components/ui";
 import { api } from "@/lib/api";
 import { formatDateTime } from "@/lib/format";
+import { announceNotificationsChanged } from "@/lib/notification-sync";
 import type { NotificationList } from "@/lib/types";
 import { useEvents } from "@/lib/use-events";
 import { useMe } from "@/lib/use-me";
@@ -20,6 +21,7 @@ export default function NotificationsPage() {
 
   async function handleReadAll() {
     await api.post("/my/notifications/read-all");
+    announceNotificationsChanged();
     void reload();
   }
 
@@ -38,7 +40,12 @@ export default function NotificationsPage() {
           <li key={n.id}>
             <Link
               href={`/theo-doi/${n.surgeryId}`}
-              onClick={() => void api.post(`/my/notifications/${n.id}/read`).catch(() => undefined)}
+              onClick={() =>
+                void api
+                  .post(`/my/notifications/${n.id}/read`)
+                  .then(announceNotificationsChanged)
+                  .catch(() => undefined)
+              }
               className={`flex flex-col gap-1 rounded-xl border px-4 py-3 ${
                 n.readAt ? "border-border bg-surface" : "border-primary bg-surface font-semibold"
               }`}
