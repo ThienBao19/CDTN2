@@ -45,8 +45,12 @@ export function unique(prefix: string): string {
   return `${prefix}${Date.now().toString().slice(-6)}${counter}`;
 }
 
+// Thêm bộ đếm để hai lần gọi trong cùng mili-giây không ra trùng số điện thoại.
+let phoneSeq = 0;
 export function uniquePhone(): string {
-  return '09' + Date.now().toString().slice(-8);
+  phoneSeq = (phoneSeq + 1) % 100;
+  const stamp = Math.floor(Date.now() / 100) % 1_000_000;
+  return '09' + String(stamp).padStart(6, '0') + String(phoneSeq).padStart(2, '0');
 }
 
 // Người nhà vào xem: SĐT + họ tên mình + họ tên bệnh nhân

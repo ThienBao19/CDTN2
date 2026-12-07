@@ -44,7 +44,7 @@ test.describe.serial('Âm báo, chuông khi kết thúc và giữ phiên ngườ
     await family.addInitScript(COUNT_SOUNDS);
     await login(staff, STAFF);
     await staff.goto('/staff/ca-moi');
-    await staff.getByLabel('Bệnh nhân mới').check();
+    await staff.getByRole('radio', { name: 'Bệnh nhân mới' }).click();
     await staff.getByLabel('Mã bệnh nhân').fill(unique('BN-'));
     await staff.getByLabel('Họ tên bệnh nhân').fill(patientName);
     await staff.getByLabel('Ngày sinh').fill('1975-02-14');

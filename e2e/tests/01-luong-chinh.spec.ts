@@ -16,7 +16,7 @@ test.describe.serial('Luồng chính nhân viên và người nhà', () => {
 
   test('TC-16: nhân viên tạo bệnh nhân mới và ca phẫu thuật', async () => {
     await staff.goto('/staff/ca-moi');
-    await staff.getByLabel('Bệnh nhân mới').check();
+    await staff.getByRole('radio', { name: 'Bệnh nhân mới' }).click();
     await staff.getByLabel('Mã bệnh nhân').fill(unique('BN-'));
     await staff.getByLabel('Họ tên bệnh nhân').fill('Võ Thị Hạnh');
     await staff.getByLabel('Ngày sinh').fill('1968-07-21');
@@ -48,7 +48,7 @@ test.describe.serial('Luồng chính nhân viên và người nhà', () => {
     await family.getByRole('button', { name: 'Xem tình trạng bệnh nhân' }).click();
     await expect(family).toHaveURL(/\/theo-doi$/);
     await family.getByText('V. T. Hạnh').click();
-    await expect(family.locator('.text-3xl.text-primary')).toHaveText('Đã tiếp nhận');
+    await expect(family.locator('.text-3xl.text-primary').first()).toHaveText('Đã tiếp nhận');
     await evidence(family, 'TC-03');
   });
 
@@ -63,7 +63,7 @@ test.describe.serial('Luồng chính nhân viên và người nhà', () => {
   });
 
   test('TC-26: màn hình người nhà tự cập nhật ngay (SSE)', async () => {
-    await expect(family.locator('.text-3xl.text-primary')).toHaveText('Đang chuẩn bị', { timeout: 5000 });
+    await expect(family.locator('.text-3xl.text-primary').first()).toHaveText('Đang chuẩn bị', { timeout: 5000 });
     await evidence(family, 'TC-26');
   });
 
