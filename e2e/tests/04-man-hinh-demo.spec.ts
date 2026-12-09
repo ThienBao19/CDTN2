@@ -7,7 +7,11 @@ test.describe.serial('Màn hình demo cho báo cáo', () => {
     await page.goto('/');
     await evidence(page, 'demo-01-trang-chu');
     await login(page, STAFF);
-    await expect(page.getByText('DEMO-001').filter({ visible: true }).first()).toBeVisible();
+    const demoRow = page.getByText('DEMO-001').filter({ visible: true }).first();
+    // Dữ liệu demo được seed theo ngày chạy seed-demo; sang ngày khác thì bỏ lọc ngày để vẫn thấy ca demo.
+    await page.getByRole('row').first().waitFor();
+    if (!(await demoRow.isVisible())) await page.getByLabel('Ngày').fill('');
+    await expect(demoRow).toBeVisible();
     await evidence(page, 'demo-02-nhan-vien-danh-sach-ca');
     await page.getByRole('row', { name: /DEMO-002/ }).getByRole('link', { name: /Chi tiết/ }).click();
     await expect(page.getByText('Lịch sử trạng thái')).toBeVisible();
